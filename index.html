@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="css/dark.css" title="dark">
-    <link rel="alternate stylesheet" href="css/light.css" title="light">
+    <link rel="stylesheet" href="css/default.css">
+    <link rel="stylesheet" href="css/index.css">
 
-    <title>Welcome</title>
+    <title>Cameron - Home</title>
 </head>
 
 <body>
@@ -18,37 +18,94 @@
                 <a href="index.html"><img src="assets/test.png" alt="Site Logo"></a>
             </figure>
 
-            <h1>Welcome To My Website!</h1>
+            <h1>Cameron Dennis</h1>
         </div>
 
         <nav>
             <ul>
-                <li><a class="mainNavElement" href="about.html">About</a></li>
-                <li><a class="mainNavElement" href="blog.html">Blog</a></li>
-                <li><a class="mainNavElement" href="education.html">Education</a></li>
-                <li><a class="mainNavElement" href="portfolio.html">Portfolio</a></li>
-                <li><a class="mainNavElement" href="skills.html">Skills</a></li>
+                <li><a class="headerNavElement" href="blog.html">Blog</a></li>
+                <li><a class="headerNavElement" href="education.html">Education</a></li>
+                <li><a class="headerNavElement" href="portfolio.html">Portfolio</a></li>
+                <li><a class="headerNavElement" href="skills.html">Skills</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facilis delectus ipsa molestias quo, modi possimus ducimus voluptatem ex et tempore repellendus repellat voluptate culpa adipisci iste laudantium tempora hic perferendis?</p>
+        <section id="about" class="card">
+            <figure>
+                <img src="assets/headShot.JPG" alt="Image of me">
+                <figcaption>Future Software Engineer</figcaption>
+            </figure>
+
+            <div id="aboutText">
+                <h2 class="cardTitle">About</h2>
+                <p id="aboutSubTitle">BSc Computer Science student studying at <a href="https://www.qmul.ac.uk/">Queen Mary University of London</a></p>
+                <p>
+                    Currently a BSc Computer Science student at Queen Mary University of London with a strong interest in software engineering. 
+                    I enjoy solving complex problems and developing my technical skills through various projects.
+                </p>
+            </div>
+        </section>
+
+        <section id="preview">
+            <h2>Previews</h2>
+
+            <div id="cards">
+                <section class="card">
+                    <a href="blog.html"><h3 class="cardTitle">Blog</h3></a>
+                    <p>
+                        A collection of my thoughts on Computer Science, technology, and my experience as an undergraduate student.
+                    </p>
+                </section>
+
+                <section class="card">
+                    <a href="education.html"><h3 class="cardTitle">Education</h3></a>
+                    <p>
+                        An overview of my education and qualifications gained as a Computer Science student.
+                    </p>
+                </section>
+
+                <section class="card">
+                    <a href="portfolio.html"><h3 class="cardTitle">Portfolio</h3></a>
+                    <p>
+                        A collection of personal projects demonstrating my interests and development within Computer Science.
+                    </p>
+                </section>
+
+                <section class="card">
+                    <a href="skills.html"><h3 class="cardTitle">Skills</h3></a>
+                    <p>
+                        A summary of the languages, tools and technologies I have used throughout my studies and projects.
+                    </p>
+                </section>
+            </div>
+
+        </section>
     </main>
 
     <footer>
         <nav>
-            <h2>Contact Information</h2>
             <ul>
-                <li><a href="tel:07700 900000">07700 900000</a></li>
-                <li><a href="mailto:82731644+git-cameron@users.noreply.github.com">82731644+git-cameron@users.noreply.github.com</a></li>
+                <li class="footerNavElement">
+                    <a href="mailto:cameron@camerond.co.uk">
+                        <img src="assets/gmail.svg" alt="Gmail Icon">
+                        cameron@camerond.co.uk
+                    </a>
+                </li>
+                <li class="footerNavElement">
+                    <a href="https://github.com/git-cameron">
+                        <img src="assets/github.svg" alt="GitHub Icon">
+                        git-cameron
+                    </a>
+                </li>
+                <li class="footerNavElement">
+                    <a href="https://www.linkedin.com/in/denniscam">
+                        <img src="assets/linkedin.svg" alt="LinkedIn Icon">
+                        denniscam
+                    </a>
+                </li>
             </ul>
-
-            <h2>Socials</h2>
-            <ul>
-
-            </ul>
-
         </nav>
 
         <p>Copyright © 2026 Cameron Dennis. All rights reserved.</p>
