@@ -1,5 +1,49 @@
-#timeLine {
-    margin: 2em;
+@media (max-width: 699px) {
+    .card {
+        margin-top: 1em;
+        margin-bottom: 1em;
+    }
+}
+
+@media (min-width: 700px) {
+    #timeLine {
+        margin: 2em;
+    }
+    
+    #timeLineList::after {
+        background-color: #5A5A5A;
+        bottom: 0;
+        content: '';
+        left: calc(7.5em - 1px);
+        position: absolute;
+        top: 0;
+        width: 2px;
+    }
+
+    .event {
+        grid-template-columns: 5em 5em 1fr;
+    }
+
+    .date {
+        position: sticky;
+    }
+
+    .marker {
+        background-color: goldenrod;
+        border-radius: 50%;
+        height: 1em;
+        justify-self: center;
+        margin-top: 0.3em;
+        position: sticky;
+        top: 2.6em;
+        width: 1em;
+        z-index: 1;
+    }
+
+    .card {
+        margin: 2em;
+    }
+
 }
 
 #timeLine h2 {
@@ -14,49 +58,18 @@
     position: relative;
 }
 
-#timeLineList::after {
-    background-color: #5A5A5A;
-    bottom: 0;
-    content: '';
-    left: calc(7.5em - 1px);
-    position: absolute;
-    top: 0;
-    width: 2px;
-}
-
 .event {
     align-items: start;
     display: grid;
-    grid-template-columns: 5em 5em 1fr;
     position: relative;
-}
-
-.event:last-child {
-    margin-bottom: 0;
 }
 
 .date {
     font-size: 1.2em;
-    position: sticky;
     text-align: center;
     top: 2em;
 }
 
-.marker {
-    background-color: goldenrod;
-    border-radius: 50%;
-    height: 1em;
-    justify-self: center;
-    margin-top: 0.3em;
-    position: sticky;
-    top: 2.6em;
-    width: 1em;
-    z-index: 1;
-}
-
-.card {
-    margin: 2em;
-}
 
 .card p, .card li {
     font-size: 1.2em;

@@ -1,13 +1,31 @@
+@media (max-width: 699px) {
+    #about {
+        margin-bottom: 1em;
+    }
+
+    #preview {
+        margin-bottom: 1em;
+    }
+}
+
+@media (min-width: 700px) {
+    #about {
+        margin: 3em;
+    }
+
+    #preview {
+        margin: 3em;
+    }
+}
+
 /*
     About
 */
 
 #about {
+    gap: 1em;
     align-items: center;
     display: flex;
-    gap: 4em;
-    margin: 3em;
-    padding: 3em;
 }
 
 #about figure {
@@ -24,7 +42,7 @@
 
 #about img {
     border-radius: 50px;
-    max-width: 300px;
+    max-width: 150px;
     width: 100%;
 }
 
@@ -54,10 +72,6 @@
 /*
     Preview
 */
-
-#preview {
-    margin: 3em;
-}
 
 #preview h2 {
     border-left: 4px solid goldenrod;
