@@ -7,16 +7,6 @@
     transition: box-shadow 0.2s, transform 0.2s ease;
 }
 
-.card:hover {
-    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.5);
-    transform: translateY(-5px);
-}
-
-.card a {
-    color: #F5F5F5;
-    transition: color 0.2s ease;
-}
-
 .card a:hover {
     color: goldenrod;
 }

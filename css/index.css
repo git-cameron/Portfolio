@@ -10,11 +10,6 @@
     padding: 3em;
 }
 
-#about:hover {
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
-    transform: none;
-}
-
 #about figure {
     align-items: center;
     display: flex;
@@ -76,4 +71,14 @@
     display: grid;
     gap: 2em;
     grid-template-columns: repeat(auto-fit, minmax(15em, 1fr));
+}
+
+#cards .card:hover {
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.5);
+    transform: translateY(-5px);
+}
+
+.card a {
+    color: #F5F5F5;
+    transition: color 0.2s ease;
 }

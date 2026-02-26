@@ -28,7 +28,6 @@
     align-items: start;
     display: grid;
     grid-template-columns: 5em 5em 1fr;
-    margin-bottom: 25vh;
     position: relative;
 }
 
@@ -53,14 +52,30 @@
     top: 2.6em;
     width: 1em;
     z-index: 1;
-    transition: transform 0.5s ease;
 }
 
 .card {
     margin: 2em;
 }
 
-.card:hover {
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
-    transform: none;
+.card p, .card li {
+    font-size: 1.2em;
+}
+
+.card a {
+    color: #D6D6D6;
+    transition: color 0.2s ease;
+}
+
+.card h4 {
+    font-size: 1.2em;
+    margin-bottom: 0.25em;
+    margin-top: 0.5em;
+}
+
+.card ul {
+    color: #D6D6D6;
+    line-height: 1.5;
+    list-style: disc;
+    margin-left: 1.5em;
 }
