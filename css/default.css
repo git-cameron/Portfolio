@@ -112,7 +112,7 @@ footer ul {
     gap: 0.5em;
     padding: 0.2em;
     text-decoration: none;
-    transition: transform 0.2s, background-color 0.2s ease;
+    transition: transform 0.2s, background-color 0.2s, color 0.2s ease;
 }
 
 .footerNavElement a:hover {

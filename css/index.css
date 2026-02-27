@@ -94,5 +94,6 @@
 
 .card a {
     color: #F5F5F5;
+    text-decoration: none;
     transition: color 0.2s ease;
 }

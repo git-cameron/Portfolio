@@ -1,0 +1,104 @@
+#featured {
+    margin-bottom: 3em;
+}
+
+#featured h2 {
+    text-align: center;
+    font-size: 3em;
+    margin-bottom: 1rem;
+}
+
+#featured > ul {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    gap: 1.5em;
+}
+
+.featuredCard {
+    display: flex;
+    background-color: #2E2E2E;
+    border: 1px solid #3F3F3F;
+    border-radius: 50px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.featuredCard figure {
+    overflow: hidden;
+    border-top-left-radius: 50px;
+    border-bottom-left-radius: 50px;
+    flex: 0 0 40%;
+    position: relative;
+}
+
+.featuredCard figure img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+}
+
+.content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 1em;
+    gap: 1em;
+}
+
+.content h3 {
+    font-size: 2em;
+}
+
+.content p {
+    font-size: 1.2em;
+    line-height: 1.2;
+    color: #D6D6D6;
+}
+
+.contentFooter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tags {
+    display: flex;
+    gap: 0.5em;
+    list-style: none;
+}
+
+.tags img {
+    width: 2em;
+}
+
+.repo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-right: 0.75rem;
+    font-size: 1.2em;
+    color: #D6D6D6;
+    text-decoration: none;
+    transition: transform 0.2s, background-color 0.2s, color 0.2s ease;
+    border-radius: 1em;
+    padding: 0.25em;
+}
+
+.repo img {
+    width: 2.5rem;
+}
+
+.repo:hover {
+    background-color: #4A4A4A;
+    color: goldenrod;
+    transform: scale(1.1);
+}
+
+#other {
+
+}
+
+#other h2 {
+    font-size: 3em;
+}
