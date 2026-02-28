@@ -1,65 +1,139 @@
-#featured {
-    margin-bottom: 3em;
+@media (max-width: 699px) {
+    #featured, #other {
+        margin: 1em;
+    }
+
+    #other > ul {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    }
+    
+    .featuredCard {
+        flex-direction: column;
+    }
+
+    .featuredCard figure {
+        border-top-left-radius: 50px;
+        border-top-right-radius: 50px;
+        height: 200px;
+        overflow: hidden;
+    }
 }
 
-#featured h2 {
-    text-align: center;
-    font-size: 3em;
-    margin-bottom: 1rem;
+@media (min-width: 700px) {
+    #featured, #other {
+        margin: 3em;
+    }
+
+    #other > ul {
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    }
+
+    .featuredCard figure {
+        border-bottom-left-radius: 50px;
+        border-top-left-radius: 50px;
+        flex: 0 0 40%;
+        overflow: hidden;
+        position: relative;
+    }
+
+    .featuredCard figure img {
+        position: absolute;
+    }
+}
+
+#featured {
+    margin-top: 1em;
+    margin-bottom: 3em;
 }
 
 #featured > ul {
     display: flex;
     flex-direction: column;
+    gap: 2em;
     list-style: none;
-    gap: 1.5em;
 }
 
-.featuredCard {
-    display: flex;
-    background-color: #2E2E2E;
-    border: 1px solid #3F3F3F;
-    border-radius: 50px;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+#featured h2 {
+    font-size: 2em;
+    margin-bottom: 1rem;
+    text-align: center;
 }
 
-.featuredCard figure {
-    overflow: hidden;
-    border-top-left-radius: 50px;
-    border-bottom-left-radius: 50px;
-    flex: 0 0 40%;
-    position: relative;
+#other {
+    margin-bottom: 1em;
 }
+
+#other h2 {
+    border-left: 4px solid goldenrod;
+    font-size: 2em;
+    margin-bottom: 0.75em;
+    padding-left: 0.5em;
+}
+
+#other > ul {
+    display: grid;
+    gap: 2em;
+    list-style: none;
+}
+
+/*
+    Featured Card
+*/
 
 .featuredCard figure img {
-    width: 100%;
+    transition: transform 0.5s ease;
+}
+
+.featuredCard:hover figure img {
+    transform: scale(1.2);
+}
+
+/*
+    Other Card
+*/
+
+.otherCard {
+    flex-direction: column;
+}
+
+.otherCard figure {
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+    height: 200px;
+    overflow: hidden;
+}
+
+/*
+    Card
+*/
+
+.card {
+    display: flex;
+    padding: 0;
+}
+
+.cardTitle {
+    align-self: flex-start;
+    margin-bottom: 0;
+}
+
+.card figure img {
     height: 100%;
     object-fit: cover;
-    position: absolute;
+    width: 100%;
 }
 
 .content {
-    flex: 1;
     display: flex;
     flex-direction: column;
-    padding: 1em;
     gap: 1em;
-}
-
-.content h3 {
-    font-size: 2em;
-}
-
-.content p {
-    font-size: 1.2em;
-    line-height: 1.2;
-    color: #D6D6D6;
+    padding: 1.5em;
 }
 
 .contentFooter {
+    align-items: center;
     display: flex;
     justify-content: space-between;
-    align-items: center;
 }
 
 .tags {
@@ -70,35 +144,60 @@
 
 .tags img {
     width: 2em;
+    transition: transform 0.2s ease;
 }
 
-.repo {
-    display: flex;
+.tags img:hover {
+    transform: scale(1.2);
+}
+
+.content .codeLink {
     align-items: center;
+    border-radius: 1em;
+    color: #F5F5F5;
+    display: flex;
+    font-size: 1.2em;
     gap: 0.5rem;
     margin-right: 0.75rem;
-    font-size: 1.2em;
-    color: #D6D6D6;
+    padding: 0.25em;
     text-decoration: none;
     transition: transform 0.2s, background-color 0.2s, color 0.2s ease;
-    border-radius: 1em;
-    padding: 0.25em;
 }
 
-.repo img {
+.codeLink img {
     width: 2.5rem;
 }
 
-.repo:hover {
+.codeLink:hover, #githubLink a:hover  {
     background-color: #4A4A4A;
     color: goldenrod;
     transform: scale(1.1);
 }
 
-#other {
+/*
+    GitHub Link
+*/
 
+#githubLink {
+    align-items: center;
+    display: flex;
+    font-size: 1.2em;
+    gap: 0.5em;
+    justify-content: center;
+    margin-top: 1.5em;
 }
 
-#other h2 {
-    font-size: 3em;
+#githubLink a {
+    align-items: center;
+    border-radius: 0.5em;
+    color: #F5F5F5;
+    display: flex;
+    padding: 0.2em;
+    gap: 0.3em;
+    text-decoration: none;
+    transition: transform 0.2s, background-color 0.2s, color 0.2s ease;
+}
+
+#githubLink img {
+    width: 1.5em;
 }

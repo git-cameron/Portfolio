@@ -1,19 +1,11 @@
 @media (max-width: 699px) {
-    #about {
-        margin-bottom: 1em;
-    }
-
-    #preview {
+    #about, #preview {
         margin-bottom: 1em;
     }
 }
 
 @media (min-width: 700px) {
-    #about {
-        margin: 3em;
-    }
-
-    #preview {
+    #about, #preview {
         margin: 3em;
     }
 }
@@ -75,25 +67,26 @@
 
 #preview h2 {
     border-left: 4px solid goldenrod;
-    color: #F5F5F5;
     font-size: 2em;
     margin-bottom: 0.75em;
     padding-left: 0.5em;
 }
 
-#cards {
+#preview ul {
     display: grid;
     gap: 2em;
     grid-template-columns: repeat(auto-fit, minmax(15em, 1fr));
+    list-style: none;
 }
 
-#cards .card:hover {
-    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.5);
-    transform: translateY(-5px);
+#preview li {
+    display: contents;
 }
 
-.card a {
+#preview .card a {
     color: #F5F5F5;
-    text-decoration: none;
-    transition: color 0.2s ease;
+}
+
+#preview .card a:hover {
+    color: goldenrod;
 }
