@@ -8,11 +8,11 @@
 }
 
 .card:hover {
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5), 0 0 15px rgba(63, 63, 63, 0.6);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5), 0 0 10px rgba(63, 63, 63, 0.4);
 }
 
 .card.jump:hover {
-    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.5), 0 0 15px rgba(63, 63, 63, 0.6);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.5), 0 0 10px rgba(63, 63, 63, 0.4);
     transform: translateY(-5px);
 }
 
