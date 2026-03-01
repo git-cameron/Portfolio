@@ -15,8 +15,8 @@
 */
 
 #about {
-    gap: 1em;
     align-items: center;
+    gap: 1em;
     display: flex;
 }
 
