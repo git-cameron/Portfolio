@@ -1,0 +1,111 @@
+@media (max-width: 699px) {
+    main {
+        gap: 1em;
+    }
+}
+
+@media (min-width: 700px) {
+    main {
+        gap: 3em;
+    }
+    
+    #blogHeader {
+        margin-left: 3em;
+        margin-right: 3em;
+    }
+
+    #posts {
+        margin-left: 3em;
+    }
+
+    #sideBar {
+        margin-right: 1em;
+    }
+}
+
+main {
+    align-items: flex-start;
+    display: flex;
+}
+
+#blog {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+#blog h2 {
+    font-size: 2em;
+}
+
+#posts {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+    list-style: none;
+    margin-top: 2em;
+}
+
+#posts li {
+
+}
+
+.blogPost {
+
+}
+
+.postHeader {
+    align-items: center;
+    display: flex;
+    position: relative;
+    width: 100%;
+}
+
+.cardTitle {
+
+}
+
+.date {
+    position: absolute;
+    right: 1em;
+}
+
+.content {
+
+}
+
+#sideBar {
+    align-items: center;
+    display: flex;
+    flex: 0 0 auto;
+    flex-direction: column;
+    gap: 1em;
+    margin-top: 4.5em;
+    position: sticky;
+    top: 1em;
+}
+
+#login, #newPost {
+    border: 1px solid rgba(218, 165, 32, 0.5);
+    border-radius: 1em ;
+    color: goldenrod;
+    padding-top: 0.25em;
+    padding-bottom: 0.25em;
+    text-align: center;
+    transition: background-color 0.2s, box-shadow 0.2s, transform 0.2s ease;
+    width: 60%;
+}
+
+#login:hover, #newPost:hover {
+    background-color: rgba(218, 165, 32, 0.1);
+    box-shadow: 0 0 8px rgba(218, 165, 32, 0.25);
+    transform: scale(1.1);
+}
+
+#sideBar p {
+
+}
+
+#newPost {
+
+}

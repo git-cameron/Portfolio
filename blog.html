@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/reset.css">
     <link rel="stylesheet" href="css/default.css">
+    <link rel="stylesheet" href="css/card.css">
+    <link rel="stylesheet" href="css/blog.css">
 
     <title>Cameron - Blog</title>
 </head>
@@ -31,7 +33,55 @@
     </header>
 
     <main>
-        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facilis delectus ipsa molestias quo, modi possimus ducimus voluptatem ex et tempore repellendus repellat voluptate culpa adipisci iste laudantium tempora hic perferendis?</p>
+        <section id="blog">
+            <h2>Blog Posts</h2>
+            <ol id="posts">
+                <li>
+                    <article class="blogPost card">
+                        <div class="postHeader">
+                            <h3 class="cardTitle">Placeholder Title</h2>
+                            <p class="date">1st January 2026</p>
+                        </div>
+                        <p class="content">
+                            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ut architecto quibusdam ex ad similique animi 
+                            ipsam omnis commodi dignissimos deleniti, totam minima rem voluptatibus modi doloremque consequatur adipisci et. In?
+                        </p>
+                    </article>
+                </li>
+
+                <li>
+                    <article class="blogPost card">
+                        <div class="postHeader">
+                            <h3 class="cardTitle">Placeholder Title</h2>
+                            <p class="date">1st January 2026</p>
+                        </div>
+                        <p class="content">
+                            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ut architecto quibusdam ex ad similique animi 
+                            ipsam omnis commodi dignissimos deleniti, totam minima rem voluptatibus modi doloremque consequatur adipisci et. In?
+                        </p>
+                    </article>
+                </li>
+
+                <li>
+                    <article class="blogPost card">
+                        <div class="postHeader">
+                            <h3 class="cardTitle">Placeholder Title</h2>
+                            <p class="date">1st January 2026</p>
+                        </div>
+                        <p class="content">
+                            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ut architecto quibusdam ex ad similique animi 
+                            ipsam omnis commodi dignissimos deleniti, totam minima rem voluptatibus modi doloremque consequatur adipisci et. In?
+                        </p>
+                    </article>
+                </li>
+            </ol>
+        </section>
+
+        <aside id="sideBar" class="card">
+            <a id="login" href="login.html">Login</a>
+            <p>Sign in to add a new post.</p>
+            <a id="newPost" href="addEntry.html">+ Add Post</a>
+        </aside>
     </main>
 
     <footer>
