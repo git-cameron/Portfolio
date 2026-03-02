@@ -1,0 +1,72 @@
+@media (max-width: 699px) {
+    .formCard {
+        margin-top: 1em;
+        margin-bottom: 1em;
+    }
+}
+
+@media (min-width: 700px) {
+    .formCard {
+        margin: 3em;
+    }
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.formCard h2 {
+    font-size: 2em;
+    margin-bottom: 0.5em;
+    text-align: center;
+}
+
+input, textarea {
+    background-color: #2A2A2A;
+    border: 1px solid #3F3F3F;
+    border-radius: 1em;
+    color: #F5F5F5;
+    font-size: 1em;
+    padding: 1em;
+    transition: border-color 0.2s, box-shadow 0.2s ease;
+}
+
+input {
+    font-size: 1.2em;
+}
+
+textarea {
+    min-height: 200px;
+    resize: vertical;
+}
+
+input:focus, textarea:focus {
+    border-color: rgba(218, 165, 32, 0.5);
+    box-shadow: 0 0 8px rgba(218, 165, 32, 0.25);
+    outline: none;
+}
+
+.buttons {
+    align-self: center;
+    display: flex;
+    gap: 2em;
+}
+
+button {
+    background-color: #2E2E2E;
+    border: 1px solid rgba(218, 165, 32, 0.5);
+    border-radius: 1em;
+    color: goldenrod;
+    font-size: 1.2em;
+    padding: 0.25em 1.5em;
+    cursor: pointer;
+    transition: background-color 0.2s, box-shadow 0.2s, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: rgba(218, 165, 32, 0.1);
+    box-shadow: 0 0 8px rgba(218, 165, 32, 0.25);
+    transform: scale(1.05);
+}

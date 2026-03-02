@@ -7,6 +7,7 @@
 
     .postHeader {
         flex-direction: column;
+        margin-bottom: 0.5em;
     }
 
     #sideBar {
@@ -33,6 +34,7 @@
     }
 
     .postHeader {
+        align-items: center;
         gap: 1em;
     }
 
@@ -74,7 +76,6 @@ main {
 }
 
 .postHeader {
-    align-items: center;
     display: flex;
     justify-content: space-between;
     width: 100%;
@@ -92,7 +93,7 @@ main {
 
 #login, #newPost {
     border: 1px solid rgba(218, 165, 32, 0.5);
-    border-radius: 1em ;
+    border-radius: 1em;
     color: goldenrod;
     padding-bottom: 0.25em;
     padding-top: 0.25em;
@@ -103,5 +104,5 @@ main {
 #login:hover, #newPost:hover {
     background-color: rgba(218, 165, 32, 0.1);
     box-shadow: 0 0 8px rgba(218, 165, 32, 0.25);
-    transform: scale(1.1);
+    transform: scale(1.05);
 }
