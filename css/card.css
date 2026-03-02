@@ -33,10 +33,11 @@
 }
 
 .cardTitle {
-    border-bottom: 2px solid goldenrod;
-    display: inline-block;
     font-size: 2em;
     margin-bottom: 0.25em;
-    padding-bottom: 0.1em;
-    text-decoration: none;
+    text-decoration: underline;
+    text-decoration-color: goldenrod;
+    text-decoration-skip-ink: none;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.25em;
 }

@@ -17,7 +17,8 @@
 
 @media (min-width: 700px) {
     #featured, #other {
-        margin: 3em;
+        margin-left: 3em;
+        margin-right: 3em;
     }
 
     #other > ul {
