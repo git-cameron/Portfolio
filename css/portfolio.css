@@ -61,7 +61,7 @@
 }
 
 #other h2 {
-    border-left: 4px solid goldenrod;
+    border-left: 4px solid var(--accent);
     font-size: 2em;
     margin-bottom: 0.75em;
     padding-left: 0.5em;
@@ -166,14 +166,14 @@
 .content .codeLink {
     align-items: center;
     border-radius: 1em;
-    color: #F5F5F5;
+    color: var(--textPrimary);
     display: flex;
     gap: 0.5rem;
     margin-left: 0.5em;
     margin-right: 0.5em;
     padding: 0.25em;
     text-decoration: none;
-    transition: transform 0.2s, background-color 0.2s, color 0.2s ease;
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
 
 .codeLink img {
@@ -181,8 +181,8 @@
 }
 
 .codeLink:hover, #githubLink a:hover  {
-    background-color: #4A4A4A;
-    color: goldenrod;
+    background-color: var(--hover);
+    color: var(--accent);
     transform: scale(1.1);
 }
 
@@ -202,12 +202,12 @@
 #githubLink a {
     align-items: center;
     border-radius: 0.5em;
-    color: #F5F5F5;
+    color: var(--textPrimary);
     display: flex;
     gap: 0.3em;
     padding: 0.2em;
     text-decoration: none;
-    transition: transform 0.2s, background-color 0.2s, color 0.2s ease;
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
 
 #githubLink img {

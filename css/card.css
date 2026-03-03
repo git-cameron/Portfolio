@@ -1,42 +1,42 @@
 .card {
-    background-color: #2E2E2E;
-    border: 1px solid #3F3F3F;
+    background-color: var(--bgCard);
+    border: 1px solid var(--border);
     border-radius: 50px;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 10px 25px var(--shadow);
     padding: 1.5em;
-    transition: box-shadow 0.2s, transform 0.2s ease;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
 }
 
 .card:hover {
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5), 0 0 10px rgba(63, 63, 63, 0.4);
+    box-shadow: 0 10px 25px var(--shadow), 0 0 10px var(--glow);
 }
 
 .card.jump:hover {
-    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.5), 0 0 10px rgba(63, 63, 63, 0.4);
+    box-shadow: 0 15px 25px var(--shadow), 0 0 10px var(--glow);
     transform: translateY(-5px);
 }
 
 .card p, .card li {
-    color: #D6D6D6;
+    color: var(--textSecondary);
     font-size: 1.2em;
     line-height: 1.5;
 }
 
 .card a {
-    color: #D6D6D6;
+    color: var(--textSecondary);
     text-decoration: none;
     transition: color 0.2s ease;
 }
 
 .card a:hover {
-    color: goldenrod;
+    color: var(--accent);
 }
 
 .cardTitle {
     font-size: 2em;
     margin-bottom: 0.25em;
     text-decoration: underline;
-    text-decoration-color: goldenrod;
+    text-decoration-color: var(--accent);
     text-decoration-skip-ink: none;
     text-decoration-thickness: 2px;
     text-underline-offset: 0.25em;

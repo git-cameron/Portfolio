@@ -11,7 +11,7 @@
     }
     
     #timeLineList::after {
-        background-color: #5A5A5A;
+        background-color: var(--bar);
         bottom: 0;
         content: '';
         left: calc(7.5em - 1px);
@@ -29,7 +29,7 @@
     }
 
     .marker {
-        background-color: goldenrod;
+        background-color: var(--accent);
         border-radius: 50%;
         height: 1em;
         justify-self: center;

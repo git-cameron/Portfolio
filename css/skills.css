@@ -10,7 +10,7 @@
 }
 
 #subTitle {
-    color: #D6D6D6;
+    color: var(--textSecondary);
     font-size: 1.2em;
     text-align: center;
 }
@@ -20,12 +20,12 @@
 }
 
 .skills {
-    margin-bottom: 2em;
+    margin-bottom: 1em;
     margin-top: 2em;
 }
 
 .skills h2 {
-    border-left: 4px solid goldenrod;
+    border-left: 4px solid var(--accent);
     font-size: 2em;
     margin-bottom: 0.75em;
     padding-left: 0.5em;
@@ -40,21 +40,21 @@
 
 .skills li {
     align-items: center;
-    background-color: #2E2E2E;
-    border: 1px solid #3F3F3F;
+    background-color: var(--bgCard);
+    border: 1px solid var(--border);
     border-radius: 1em;
     box-shadow: 0 3px 10px rgba(0,0,0,0.3);
-    color: #D6D6D6;
+    color: var(--textSecondary);
     display: grid;
     font-size: 1.2em;
     gap: 1em;
     grid-template-columns: 6em 1fr 7em;
     padding: 0.5em;
-    transition: box-shadow 0.2s, transform 0.2s ease;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
 }
 
 .skills li:hover {
-    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3), 0 0 5px rgba(63, 63, 63, 0.4);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3), 0 0 5px var(--glow);
     transform: translateY(-2px);
 }
 
@@ -79,11 +79,11 @@
 }
 
 .barOuter {
-    background-color: #383838;
+    background-color: var(--bar);
 }
 
 .barInner {
-    background-color: goldenrod;
+    background-color: var(--accent);
 }
 
 .familiar {
@@ -103,15 +103,15 @@
 }
 
 .experience {
-    border: 1px solid #3F3F3F;
+    border: 1px solid var(--border);
     border-radius: 1em;
     padding: 0.2em;
     text-align: center;
-    transition: background-color 0.2s, border-color 0.2s, box-shadow 0.2s ease;
+    transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .skills li:hover .experience {
-    background-color: rgba(218, 165, 32, 0.1);
-    border-color: rgba(218, 165, 32, 0.5);
-    box-shadow: 0 0 8px rgba(218, 165, 32, 0.25);
+    background-color: var(--buttonHover);
+    border-color: var(--buttonBorder);
+    box-shadow: 0 0 8px var(--buttonGlow);
 }

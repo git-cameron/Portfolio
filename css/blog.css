@@ -92,17 +92,17 @@ main {
 }
 
 #login, #newPost {
-    border: 1px solid rgba(218, 165, 32, 0.5);
+    border: 1px solid var(--buttonBorder);
     border-radius: 1em;
-    color: goldenrod;
+    color: var(--accent);
     padding-bottom: 0.25em;
     padding-top: 0.25em;
     text-align: center;
-    transition: background-color 0.2s, box-shadow 0.2s, transform 0.2s ease;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
 }
 
 #login:hover, #newPost:hover {
-    background-color: rgba(218, 165, 32, 0.1);
-    box-shadow: 0 0 8px rgba(218, 165, 32, 0.25);
+    background-color: var(--buttonHover);
+    box-shadow: 0 0 8px var(--buttonGlow);
     transform: scale(1.05);
 }
