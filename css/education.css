@@ -1,13 +1,12 @@
 @media (max-width: 699px) {
     .card {
-        margin-top: 1em;
-        margin-bottom: 1em;
+        margin: 1em 0;
     }
 }
 
 @media (min-width: 700px) {
     #timeLine {
-        margin: 2em;
+        margin: 0 2em 2em;
     }
     
     #timeLineList::after {
@@ -33,9 +32,9 @@
         border-radius: 50%;
         height: 1em;
         justify-self: center;
-        margin-top: 0.3em;
+        margin-top: 0.4em; /* Line up marker with date */
         position: sticky;
-        top: 2.6em;
+        top: 2.8em; /* Line up marker with date */
         width: 1em;
         z-index: 1;
     }
@@ -47,8 +46,7 @@
 
 #timeLine h2 {
     font-size: 2em;
-    margin-bottom: 1em;
-    margin-top: 1em;
+    margin: 0.5em 0;
     text-align: center;
 }
 

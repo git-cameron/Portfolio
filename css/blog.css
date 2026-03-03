@@ -12,14 +12,14 @@
 
     #sideBar {
         flex-direction: row;
+        margin-top: 0.5em;
         order: -1;
         padding: 0.75em;
         text-align: center;
     }
 
     #login, #newPost {
-        padding-left: 1em;
-        padding-right: 1em;
+        padding: 1em;
     }
 }
 
@@ -27,6 +27,10 @@
     main {
         align-items: flex-start;
         gap: 3em;
+    }
+
+    #blog {
+        margin-top: 1em;
     }
 
     #blog h2, #posts {
@@ -42,8 +46,7 @@
         flex: 0 0 auto;
         flex-direction: column;
         margin-right: 1em;
-        position: sticky;
-        top: 20%;
+        margin-top: 4.5em;
         width: 8em;
     }
 
@@ -79,10 +82,6 @@ main {
     display: flex;
     justify-content: space-between;
     width: 100%;
-}
-
-.date {
-    flex-shrink: 0;
 }
 
 #sideBar {

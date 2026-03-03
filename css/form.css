@@ -1,13 +1,19 @@
 @media (max-width: 699px) {
     .formCard {
-        margin-top: 1em;
-        margin-bottom: 1em;
+        margin: 1em 0;
+    }
+
+    textarea {
+        resize: none;
     }
 }
 
 @media (min-width: 700px) {
     .formCard {
-        margin: 3em;
+        margin: 1.5em auto;
+        max-width: calc(100% - 9em);
+        min-width: 450px;
+        width: fit-content;
     }
 }
 
@@ -28,7 +34,6 @@ input, textarea {
     border: 1px solid var(--border);
     border-radius: 1em;
     color: var(--textPrimary);
-    font-size: 1em;
     padding: 1em;
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
@@ -38,8 +43,10 @@ input {
 }
 
 textarea {
+    box-sizing: border-box;
+    max-width: 100%;
     min-height: 200px;
-    resize: vertical;
+    min-width: 100%;
 }
 
 input:focus, textarea:focus {

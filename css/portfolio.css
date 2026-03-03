@@ -17,8 +17,7 @@
 
 @media (min-width: 700px) {
     #featured, #other {
-        margin-left: 3em;
-        margin-right: 3em;
+        margin: 0 3em;
     }
 
     #other > ul {
@@ -43,17 +42,17 @@
     margin-top: 1em;
 }
 
+#featured h2 {
+    font-size: 2em;
+    margin-bottom: 0.75em;
+    text-align: center;
+}
+
 #featured > ul {
     display: flex;
     flex-direction: column;
     gap: 2em;
     list-style: none;
-}
-
-#featured h2 {
-    font-size: 2em;
-    margin-bottom: 0.75em;
-    text-align: center;
 }
 
 #other {
@@ -130,8 +129,7 @@
     flex: 1;
     flex-direction: column;
     gap: 1em;
-    padding: 1.5em;
-    padding-bottom: 0.5em;
+    padding: 1.5em 1.5em 0.5em;
 }
 
 .content p {

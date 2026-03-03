@@ -46,8 +46,11 @@ header, main, footer {
     box-sizing: border-box;
     margin: 0 auto;
     max-width: 1280px;
-    padding: 1em;
     width: 100%;
+}
+
+main, footer {
+    padding: 1em;
 }
 
 /*
@@ -56,12 +59,7 @@ header, main, footer {
 
 header {
     background-color: var(--bgHeader);
-}
-
-header h1 {
-    font-size: 2.5em;
-    margin-bottom: 0.15em;
-    text-align: center;
+    padding: 0.25em 1em;
 }
 
 header ul {
@@ -77,8 +75,7 @@ header ul {
     color: var(--accent);
     display: inline-block;
     font-size: 1.25em;
-    margin-top: 0.25em;
-    margin-bottom: 0.25em;
+    margin: 0.25em 0;
     padding: 0.2em;
     text-decoration: none;
     transition: transform 0.2s ease, background-color 0.2s ease;
@@ -126,8 +123,7 @@ footer ul {
     color: var(--textPrimary);
     display: flex;
     gap: 0.5em;
-    margin-bottom: 0.25em;
-    margin-top: 0.25em;
+    margin: 0.25em 0;
     padding: 0.2em;
     text-decoration: none;
     transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
@@ -149,5 +145,6 @@ footer ul {
 
 footer p {
     color: var(--textCaption);
+    margin-top: 0.25em;
     text-align: center;
 }
