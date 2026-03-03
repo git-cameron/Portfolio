@@ -35,6 +35,11 @@ body {
     color: var(--textPrimary);
     display: flex;
     flex-direction: column;
+    font-family: "Exo 2", sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Oxanium", sans-serif;
 }
 
 header, main, footer {
