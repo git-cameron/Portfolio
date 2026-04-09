@@ -6,26 +6,16 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Oxanium:wght@200..800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="css/default.css">
-    <link rel="stylesheet" href="css/card.css">
-    <link rel="stylesheet" href="css/blog.css">
+    <link rel="stylesheet" href="/assets/styles/reset.css">
+    <link rel="stylesheet" href="/assets/styles/default.css">
+    <link rel="stylesheet" href="/assets/styles/card.css">
+    <link rel="stylesheet" href="/assets/styles/blog.css">
 
     <title>Cameron - Blog</title>
 </head>
 
 <body>
-    <header>
-        <nav>
-            <ul>
-                <li><a class="headerNavElement" href="index.html">Home</a></li>
-                <li><a class="headerNavElement" href="blog.html">Blog</a></li>
-                <li><a class="headerNavElement" href="education.html">Education</a></li>
-                <li><a class="headerNavElement" href="portfolio.html">Portfolio</a></li>
-                <li><a class="headerNavElement" href="skills.html">Skills</a></li>
-            </ul>
-        </nav>
-    </header>
+    <?php include __DIR__."/partials/header.php"; ?>
 
     <main>
         <section id="blog">
@@ -99,38 +89,12 @@
         </section>
 
         <aside id="sideBar" class="card">
-            <a id="login" href="login.html">Login</a>
+            <a id="login" href="/login">Login</a>
             <p>Sign in to add a new post.</p>
-            <a id="newPost" href="addEntry.html">+ Add Post</a>
+            <a id="newPost" href="/add-entry">+ Add Post</a>
         </aside>
     </main>
 
-    <footer>
-        <nav>
-            <ul>
-                <li class="footerNavElement">
-                    <a href="mailto:cameron@camerond.co.uk">
-                        <img class="invert" src="assets/mail.svg" alt="Mail Icon">
-                        cameron@camerond.co.uk
-                    </a>
-                </li>
-                <li class="footerNavElement">
-                    <a href="https://github.com/git-cameron">
-                        <img src="assets/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon">
-                        git-cameron
-                    </a>
-                </li>
-                <li class="footerNavElement">
-                    <a href="https://www.linkedin.com/in/denniscam">
-                        <img src="assets/InBug-White.png" alt="LinkedIn Icon">
-                        denniscam
-                    </a>
-                </li>
-            </ul>
-        </nav>
-
-        <p>Copyright © 2026 Cameron Dennis. All rights reserved.</p>
-    </footer>
-    
+    <?php include __DIR__."/partials/footer.php"; ?>    
 </body>
 </html>

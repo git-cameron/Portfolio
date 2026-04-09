@@ -6,25 +6,15 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Oxanium:wght@200..800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="css/default.css">
-    <link rel="stylesheet" href="css/skills.css">
+    <link rel="stylesheet" href="/assets/styles/reset.css">
+    <link rel="stylesheet" href="/assets/styles/default.css">
+    <link rel="stylesheet" href="/assets/styles/skills.css">
 
     <title>Cameron - Skills</title>
 </head>
 
 <body>
-    <header>
-        <nav>
-            <ul>
-                <li><a class="headerNavElement" href="index.html">Home</a></li>
-                <li><a class="headerNavElement" href="blog.html">Blog</a></li>
-                <li><a class="headerNavElement" href="education.html">Education</a></li>
-                <li><a class="headerNavElement" href="portfolio.html">Portfolio</a></li>
-                <li><a class="headerNavElement" href="skills.html">Skills</a></li>
-            </ul>
-        </nav>
-    </header>
+    <?php include __DIR__."/partials/header.php"; ?>
 
     <main>
         <p id="subTitle">Languages, libraries and tools I have used throughout my studies and projects.</p>
@@ -33,7 +23,7 @@
             <ul>
                 <li>
                     <div class="skill">
-                        <img src="assets/C++.svg" alt="C++ Icon" title="C++">
+                        <img src="/assets/images/C++.svg" alt="C++ Icon" title="C++">
                         <p>C++</p>
                     </div>
                     <div class="barOuter">
@@ -44,7 +34,7 @@
 
                 <li>
                     <div class="skill">
-                        <img src="assets/CSS3.svg" alt="CSS3 Icon" title="CSS">
+                        <img src="/assets/images/CSS3.svg" alt="CSS3 Icon" title="CSS">
                         <p>CSS</p>
                     </div>
                     <div class="barOuter">
@@ -55,7 +45,7 @@
 
                 <li>
                     <div class="skill">
-                        <img src="assets/HTML5.svg" alt="HTML5 Icon" title="HTML">
+                        <img src="/assets/images/HTML5.svg" alt="HTML5 Icon" title="HTML">
                         <p>HTML</p>
                     </div>
                     <div class="barOuter">
@@ -66,7 +56,7 @@
 
                 <li>
                     <div class="skill">
-                        <img src="assets/Java.svg" alt="Java Icon" title="Java">
+                        <img src="/assets/images/Java.svg" alt="Java Icon" title="Java">
                         <p>Java</p>
                     </div>
                     <div class="barOuter">
@@ -77,7 +67,7 @@
 
                 <li>
                     <div class="skill">
-                        <img src="assets/Python.svg" alt="Python Icon" title="Python">
+                        <img src="/assets/images/Python.svg" alt="Python Icon" title="Python">
                         <p>Python</p>
                     </div>
                     <div class="barOuter">
@@ -93,7 +83,7 @@
             <ul>
                 <li>
                     <div class="skill">
-                        <img src="assets/libGDX.png" alt="libGDX Icon" title="libGDX">
+                        <img src="/assets/images/libGDX.png" alt="libGDX Icon" title="libGDX">
                         <p>libGDX</p>
                     </div>
                     <div class="barOuter">
@@ -104,7 +94,7 @@
 
                 <li>
                     <div class="skill">
-                        <img src="assets/OpenGL.svg" alt="OpenGL Icon" title="OpenGL">
+                        <img src="/assets/images/OpenGL.svg" alt="OpenGL Icon" title="OpenGL">
                         <p>OpenGL</p>
                     </div>
                     <div class="barOuter">
@@ -120,7 +110,7 @@
             <ul>
                 <li>
                     <div class="skill">
-                        <img src="assets/Git.svg" alt="Git Icon" title="Git">
+                        <img src="/assets/images/Git.svg" alt="Git Icon" title="Git">
                         <p>Git</p>
                     </div>
                     <div class="barOuter">
@@ -131,7 +121,7 @@
 
                 <li>
                     <div class="skill">
-                        <img src="assets/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon" title="GitHub">
+                        <img src="/assets/images/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon" title="GitHub">
                         <p>GitHub</p>
                     </div>
                     <div class="barOuter">
@@ -142,7 +132,7 @@
 
                 <li>
                     <div class="skill">
-                        <img src="assets/IntelliJ IDEA.svg" alt="IntelliJ Icon" title="IntelliJ IDEA">
+                        <img src="/assets/images/IntelliJ IDEA.svg" alt="IntelliJ Icon" title="IntelliJ IDEA">
                         <p>IntelliJ</p>
                     </div>
                     <div class="barOuter">
@@ -153,7 +143,7 @@
 
                 <li>
                     <div class="skill">
-                        <img src="assets/PyCharm.svg" alt="PyCharm Icon" title="PyCharm">
+                        <img src="/assets/images/PyCharm.svg" alt="PyCharm Icon" title="PyCharm">
                         <p>PyCharm</p>
                     </div>
                     <div class="barOuter">
@@ -164,7 +154,7 @@
 
                 <li>
                     <div class="skill">
-                        <img src="assets/Visual Studio.svg" alt="Visual Studio Icon" title="Visual Studio">
+                        <img src="/assets/images/Visual Studio.svg" alt="Visual Studio Icon" title="Visual Studio">
                         <p>Visual Studio</p>
                     </div>
                     <div class="barOuter">
@@ -175,7 +165,7 @@
 
                 <li>
                     <div class="skill">
-                        <img src="assets/Visual Studio Code (VS Code).svg" alt="VS Code Icon" title="Visual Studio Code">
+                        <img src="/assets/images/Visual Studio Code (VS Code).svg" alt="VS Code Icon" title="Visual Studio Code">
                         <p>VS Code</p>
                     </div>
                     <div class="barOuter">
@@ -188,32 +178,6 @@
         </section>
     </main>
 
-    <footer>
-        <nav>
-            <ul>
-                <li class="footerNavElement">
-                    <a href="mailto:cameron@camerond.co.uk">
-                        <img class="invert" src="assets/mail.svg" alt="Mail Icon">
-                        cameron@camerond.co.uk
-                    </a>
-                </li>
-                <li class="footerNavElement">
-                    <a href="https://github.com/git-cameron">
-                        <img src="assets/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon">
-                        git-cameron
-                    </a>
-                </li>
-                <li class="footerNavElement">
-                    <a href="https://www.linkedin.com/in/denniscam">
-                        <img src="assets/InBug-White.png" alt="LinkedIn Icon">
-                        denniscam
-                    </a>
-                </li>
-            </ul>
-        </nav>
-
-        <p>Copyright © 2026 Cameron Dennis. All rights reserved.</p>
-    </footer>
-    
+    <?php include __DIR__."/partials/footer.php"; ?>    
 </body>
 </html>

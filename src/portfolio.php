@@ -6,26 +6,16 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Oxanium:wght@200..800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="css/default.css">
-    <link rel="stylesheet" href="css/card.css">
-    <link rel="stylesheet" href="css/portfolio.css">
+    <link rel="stylesheet" href="/assets/styles/reset.css">
+    <link rel="stylesheet" href="/assets/styles/default.css">
+    <link rel="stylesheet" href="/assets/styles/card.css">
+    <link rel="stylesheet" href="/assets/styles/portfolio.css">
 
     <title>Cameron - Portfolio</title>
 </head>
 
 <body>
-    <header>
-        <nav>
-            <ul>
-                <li><a class="headerNavElement" href="index.html">Home</a></li>
-                <li><a class="headerNavElement" href="blog.html">Blog</a></li>
-                <li><a class="headerNavElement" href="education.html">Education</a></li>
-                <li><a class="headerNavElement" href="portfolio.html">Portfolio</a></li>
-                <li><a class="headerNavElement" href="skills.html">Skills</a></li>
-            </ul>
-        </nav>
-    </header>
+    <?php include __DIR__."/partials/header.php"; ?>
 
     <main>
         <section id="featured">
@@ -34,7 +24,7 @@
                 <li>
                     <article class="card featuredCard">
                         <figure>
-                            <img src="assets/website.png" alt="Preview of Portfolio Website">
+                            <img src="/assets/images/website.png" alt="Preview of Portfolio Website">
                         </figure>
                         <div class="content">
                             <h3 class="cardTitle">Portfolio Website</h3>
@@ -43,12 +33,12 @@
                             </p>
                             <div class="contentFooter">
                                 <ul class="tags">
-                                    <li><img src="assets/HTML5.svg" alt="HTML5 Icon" title="HTML"></li>
-                                    <li><img src="assets/CSS3.svg" alt="CSS3 Icon" title="CSS"></li>
+                                    <li><img src="/assets/images/HTML5.svg" alt="HTML5 Icon" title="HTML"></li>
+                                    <li><img src="/assets/images/CSS3.svg" alt="CSS3 Icon" title="CSS"></li>
                                 </ul>
                                 <a class="codeLink" href="https://github.com/git-cameron/Portfolio">
                                     View Code
-                                    <img src="assets/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon">
+                                    <img src="/assets/images/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon">
                                 </a>
                             </div>
                         </div>
@@ -58,7 +48,7 @@
                 <li>
                     <article class="card featuredCard">
                         <figure>
-                            <img src="assets/raytrace.png" alt="Preview of Ray Tracing">
+                            <img src="/assets/images/raytrace.png" alt="Preview of Ray Tracing">
                         </figure>
                         <div class="content">
                             <h3 class="cardTitle">Ray Tracing</h3>
@@ -67,12 +57,12 @@
                             </p>
                             <div class="contentFooter">
                                 <ul class="tags">
-                                    <li><img src="assets/C++.svg" alt="C++ Icon" title="C++"></li>
-                                    <li><img src="assets/OpenGL.svg" alt="OpenGL Icon" title="OpenGL"></li>
+                                    <li><img src="/assets/images/C++.svg" alt="C++ Icon" title="C++"></li>
+                                    <li><img src="/assets/images/OpenGL.svg" alt="OpenGL Icon" title="OpenGL"></li>
                                 </ul>
                                 <a class="codeLink" href="https://github.com/git-cameron/Ray-Tracing">
                                     View Code
-                                    <img src="assets/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon">
+                                    <img src="/assets/images/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon">
                                 </a>
                             </div>
                         </div>
@@ -82,7 +72,7 @@
                 <li>
                     <article class="card featuredCard">
                         <figure>
-                            <img src="assets/sorting.png" alt="Preview of Sound of Sorting">
+                            <img src="/assets/images/sorting.png" alt="Preview of Sound of Sorting">
                         </figure>
                         <div class="content">
                             <h3 class="cardTitle">Sound of Sorting</h3>
@@ -91,12 +81,12 @@
                             </p>
                             <div class="contentFooter">
                                 <ul class="tags">
-                                    <li><img src="assets/Java.svg" alt="Java Icon" title="Java"></li>
-                                    <li><img class="libGDX" src="assets/libGDX.png" alt="libGDX Icon" title="libGDX"></li>
+                                    <li><img src="/assets/images/Java.svg" alt="Java Icon" title="Java"></li>
+                                    <li><img class="libGDX" src="/assets/images/libGDX.png" alt="libGDX Icon" title="libGDX"></li>
                                 </ul>
                                 <a class="codeLink" href="https://github.com/git-cameron/Sorting">
                                     View Code
-                                    <img src="assets/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon">
+                                    <img src="/assets/images/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon">
                                 </a>
                             </div>
                         </div>
@@ -111,7 +101,7 @@
                 <li>
                     <article class="card jump otherCard">
                         <figure>
-                            <img src="assets/calc.png" alt="Preview of GUI Calculator">
+                            <img src="/assets/images/calc.png" alt="Preview of GUI Calculator">
                         </figure>
                         <div class="content">
                             <h3 class="cardTitle">GUI Calculator</h3>
@@ -120,11 +110,11 @@
                             </p>
                             <div class="contentFooter">
                                 <ul class="tags">
-                                    <li><img src="assets/Java.svg" alt="Java Icon" title="Java"></li>
+                                    <li><img src="/assets/images/Java.svg" alt="Java Icon" title="Java"></li>
                                 </ul>
                                 <a class="codeLink" href="https://github.com/git-cameron/Calculator">
                                     View Code
-                                    <img src="assets/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon">
+                                    <img src="/assets/images/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon">
                                 </a>
                             </div>
                         </div>
@@ -134,7 +124,7 @@
                 <li>
                     <article class="card jump otherCard">
                         <figure>
-                            <img src="assets/verlet.png" alt="Preview of Verlet Physics Simulator">
+                            <img src="/assets/images/verlet.png" alt="Preview of Verlet Physics Simulator">
                         </figure>
                         <div class="content">
                             <h3 class="cardTitle">Verlet Physics Simulator</h3>
@@ -143,12 +133,12 @@
                             </p>
                             <div class="contentFooter">
                                 <ul class="tags">
-                                    <li><img src="assets/Java.svg" alt="Java Icon" title="Java"></li>
-                                    <li><img class="libGDX" src="assets/libGDX.png" alt="libGDX Icon" title="libGDX"></li>
+                                    <li><img src="/assets/images/Java.svg" alt="Java Icon" title="Java"></li>
+                                    <li><img class="libGDX" src="/assets/images/libGDX.png" alt="libGDX Icon" title="libGDX"></li>
                                 </ul>
                                 <a class="codeLink" href="https://github.com/git-cameron/Verlet-Simulation">
                                     View Code
-                                    <img src="assets/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon">
+                                    <img src="/assets/images/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon">
                                 </a>
                             </div>
                         </div>
@@ -158,7 +148,7 @@
                 <li>
                     <article class="card jump otherCard">
                         <figure>
-                            <img src="assets/noughts.png" alt="Preview of Noughts and Crosses">
+                            <img src="/assets/images/noughts.png" alt="Preview of Noughts and Crosses">
                         </figure>
                         <div class="content">
                             <h3 class="cardTitle">Noughts and Crosses</h3>
@@ -167,12 +157,12 @@
                             </p>
                             <div class="contentFooter">
                                 <ul class="tags">
-                                    <li><img src="assets/Java.svg" alt="Java Icon" title="Java"></li>
-                                    <li><img class="libGDX" src="assets/libGDX.png" alt="libGDX Icon" title="libGDX"></li>
+                                    <li><img src="/assets/images/Java.svg" alt="Java Icon" title="Java"></li>
+                                    <li><img class="libGDX" src="/assets/images/libGDX.png" alt="libGDX Icon" title="libGDX"></li>
                                 </ul>
                                 <a class="codeLink" href="https://github.com/git-cameron/Tic-tac-toe">
                                     View Code
-                                    <img src="assets/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon">
+                                    <img src="/assets/images/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon">
                                 </a>
                             </div>
                         </div>
@@ -182,7 +172,7 @@
                 <li>
                     <article class="card jump otherCard">
                         <figure>
-                            <img src="assets/breakout.png" alt="Preview of Breakout">
+                            <img src="/assets/images/breakout.png" alt="Preview of Breakout">
                         </figure>
                         <div class="content">
                             <h3 class="cardTitle">Breakout</h3>
@@ -191,12 +181,12 @@
                             </p>
                             <div class="contentFooter">
                                 <ul class="tags">
-                                    <li><img src="assets/Java.svg" alt="Java Icon" title="Java"></li>
-                                    <li><img class="libGDX" src="assets/libGDX.png" alt="libGDX Icon" title="libGDX"></li>
+                                    <li><img src="/assets/images/Java.svg" alt="Java Icon" title="Java"></li>
+                                    <li><img class="libGDX" src="/assets/images/libGDX.png" alt="libGDX Icon" title="libGDX"></li>
                                 </ul>
                                 <a class="codeLink" href="https://github.com/git-cameron/Breakout">
                                     View Code
-                                    <img src="assets/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon">
+                                    <img src="/assets/images/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon">
                                 </a>
                             </div>
                         </div>
@@ -206,7 +196,7 @@
                 <li>
                     <article class="card jump otherCard">
                         <figure>
-                            <img src="assets/snake.png" alt="Preview of Snake">
+                            <img src="/assets/images/snake.png" alt="Preview of Snake">
                         </figure>
                         <div class="content">
                             <h3 class="cardTitle">Snake</h3>
@@ -215,12 +205,12 @@
                             </p>
                             <div class="contentFooter">
                                 <ul class="tags">
-                                    <li><img src="assets/Java.svg" alt="Java Icon" title="Java"></li>
-                                    <li><img class="libGDX" src="assets/libGDX.png" alt="libGDX Icon" title="libGDX"></li>
+                                    <li><img src="/assets/images/Java.svg" alt="Java Icon" title="Java"></li>
+                                    <li><img class="libGDX" src="/assets/images/libGDX.png" alt="libGDX Icon" title="libGDX"></li>
                                 </ul>
                                 <a class="codeLink" href="https://github.com/git-cameron/Snake">
                                     View Code
-                                    <img src="assets/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon">
+                                    <img src="/assets/images/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon">
                                 </a>
                             </div>
                         </div>
@@ -231,39 +221,13 @@
             <p id="githubLink">
                 See more on
                 <a href="https://github.com/git-cameron">
-                    <img src="assets/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon">
+                    <img src="/assets/images/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon">
                     git-cameron
                 </a>
             </p>
         </section>
     </main>
 
-    <footer>
-        <nav>
-            <ul>
-                <li class="footerNavElement">
-                    <a href="mailto:cameron@camerond.co.uk">
-                        <img class="invert" src="assets/mail.svg" alt="Mail Icon">
-                        cameron@camerond.co.uk
-                    </a>
-                </li>
-                <li class="footerNavElement">
-                    <a href="https://github.com/git-cameron">
-                        <img src="assets/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon">
-                        git-cameron
-                    </a>
-                </li>
-                <li class="footerNavElement">
-                    <a href="https://www.linkedin.com/in/denniscam">
-                        <img src="assets/InBug-White.png" alt="LinkedIn Icon">
-                        denniscam
-                    </a>
-                </li>
-            </ul>
-        </nav>
-
-        <p>Copyright © 2026 Cameron Dennis. All rights reserved.</p>
-    </footer>
-    
+    <?php include __DIR__."/partials/footer.php"; ?>    
 </body>
 </html>

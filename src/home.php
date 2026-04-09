@@ -6,32 +6,21 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Oxanium:wght@200..800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="css/default.css">
-    <link rel="stylesheet" href="css/card.css">
-    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="/assets/styles/reset.css">
+    <link rel="stylesheet" href="/assets/styles/default.css">
+    <link rel="stylesheet" href="/assets/styles/card.css">
+    <link rel="stylesheet" href="/assets/styles/home.css">
 
     <title>Cameron - Home</title>
 </head>
 
 <body>
-    <header>
-        <h1>Cameron Dennis</h1>
-        <nav>
-            <ul>
-                <li><a class="headerNavElement" href="index.html">Home</a></li>
-                <li><a class="headerNavElement" href="blog.html">Blog</a></li>
-                <li><a class="headerNavElement" href="education.html">Education</a></li>
-                <li><a class="headerNavElement" href="portfolio.html">Portfolio</a></li>
-                <li><a class="headerNavElement" href="skills.html">Skills</a></li>
-            </ul>
-        </nav>
-    </header>
+    <?php $title = "Cameron Dennis"; include __DIR__."/partials/header.php"; ?>
 
     <main>
         <section id="about" class="card">
             <figure>
-                <img src="assets/headShot.JPG" alt="Image of me">
+                <img src="/assets/images/headShot.JPG" alt="Image of me">
                 <figcaption>Future Software Engineer</figcaption>
             </figure>
 
@@ -51,7 +40,7 @@
             <ul>
                 <li>
                     <article class="card jump">
-                        <h3 class="cardTitle"><a href="blog.html">Blog</a></h3>
+                        <h3 class="cardTitle"><a href="/blog">Blog</a></h3>
                         <p>
                             A collection of my thoughts on Computer Science, technology, and my experience as an undergraduate student.
                         </p>
@@ -60,7 +49,7 @@
 
                 <li>
                     <article class="card jump">
-                        <h3 class="cardTitle"><a href="education.html">Education</a></h3>
+                        <h3 class="cardTitle"><a href="/education">Education</a></h3>
                         <p>
                             An overview of my education and qualifications gained as a Computer Science student.
                         </p>
@@ -69,7 +58,7 @@
 
                 <li>
                     <article class="card jump">
-                        <h3 class="cardTitle"><a href="portfolio.html">Portfolio</a></h3>
+                        <h3 class="cardTitle"><a href="/portfolio">Portfolio</a></h3>
                         <p>
                             A collection of personal projects demonstrating my interests and development within Computer Science.
                         </p>
@@ -78,7 +67,7 @@
 
                 <li>
                     <article class="card jump">
-                        <h3 class="cardTitle"><a href="skills.html">Skills</a></h3>
+                        <h3 class="cardTitle"><a href="/skills">Skills</a></h3>
                         <p>
                             A summary of the languages, libraries and tools I have used throughout my studies and projects.
                         </p>
@@ -88,33 +77,7 @@
 
         </section>
     </main>
-
-    <footer>
-        <nav>
-            <ul>
-                <li class="footerNavElement">
-                    <a href="mailto:cameron@camerond.co.uk">
-                        <img class="invert" src="assets/mail.svg" alt="Mail Icon">
-                        cameron@camerond.co.uk
-                    </a>
-                </li>
-                <li class="footerNavElement">
-                    <a href="https://github.com/git-cameron">
-                        <img src="assets/GitHub_Invertocat_White_Clearspace.svg" alt="GitHub Icon">
-                        git-cameron
-                    </a>
-                </li>
-                <li class="footerNavElement">
-                    <a href="https://www.linkedin.com/in/denniscam">
-                        <img src="assets/InBug-White.png" alt="LinkedIn Icon">
-                        denniscam
-                    </a>
-                </li>
-            </ul>
-        </nav>
-
-        <p>Copyright © 2026 Cameron Dennis. All rights reserved.</p>
-    </footer>
     
+    <?php include __DIR__."/partials/footer.php"; ?>
 </body>
 </html>
