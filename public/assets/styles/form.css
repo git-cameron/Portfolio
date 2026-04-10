@@ -1,5 +1,5 @@
-@media (max-width: 699px) {
-    .formCard {
+@media (max-width: 768px) {
+    .formCard, .infoCard {
         margin: 1em 0;
     }
 
@@ -8,8 +8,8 @@
     }
 }
 
-@media (min-width: 700px) {
-    .formCard {
+@media (min-width: 769px) {
+    .formCard, .infoCard {
         margin: 1.5em auto;
         max-width: calc(100% - 9em);
         min-width: 450px;
@@ -17,10 +17,22 @@
     }
 }
 
-.formCard h2 {
+.formCard, .infoCard {
+    display: flex;
+    flex-direction: column;
+}
+
+.formCard h2, .infoCard h2 {
     font-size: 2em;
-    margin-bottom: 0.5em;
     text-align: center;
+}
+
+.infoCard p {
+    text-align: center;
+}
+
+.formCard h2 {
+    margin-bottom: 0.5em;
 }
 
 form {
@@ -38,7 +50,7 @@ input, textarea {
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-input {
+input, label {
     font-size: 1.2em;
 }
 
@@ -55,13 +67,40 @@ input:focus, textarea:focus {
     outline: none;
 }
 
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25em;
+}
+
+label, .errorMessage {
+    margin-left: 1em;
+}
+
+form .errorMessage {
+    color: firebrick;
+}
+
+.errorMessage:empty {
+    display: none;
+}
+
+.inputError {
+    border-color: firebrick;
+    box-shadow: 0 0 8px rgba(178, 34, 34, 0.25);
+}
+
 .buttons {
     align-self: center;
     display: flex;
     gap: 2em;
 }
 
-button {
+.infoCard .buttons {
+    margin-top: 0.5em;
+}
+
+button, .card .buttonLink {
     background-color: var(--bgCard);
     border: 1px solid var(--buttonBorder);
     border-radius: 1em;
@@ -72,7 +111,7 @@ button {
     transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
 }
 
-button:hover {
+button:hover, .card .buttonLink:hover {
     background-color: var(--buttonHover);
     box-shadow: 0 0 8px var(--buttonGlow);
     transform: scale(1.05);

@@ -1,4 +1,4 @@
-@media (max-width: 699px) {
+@media (max-width: 768px) {
     main {
         align-items: center;
         flex-direction: column;
@@ -18,12 +18,12 @@
         text-align: center;
     }
 
-    #login, #newPost {
+    .card .buttonLink {
         padding: 1em;
     }
 }
 
-@media (min-width: 700px) {
+@media (min-width: 769px) {
     main {
         align-items: flex-start;
         gap: 3em;
@@ -50,7 +50,7 @@
         width: 8em;
     }
 
-    #login, #newPost {
+    .card .buttonLink {
         width: 90%;
     }
 }
@@ -90,7 +90,8 @@ main {
     gap: 1em;
 }
 
-#login, #newPost {
+.card .buttonLink {
+    background-color: var(--bgCard);
     border: 1px solid var(--buttonBorder);
     border-radius: 1em;
     color: var(--accent);
@@ -100,7 +101,7 @@ main {
     transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
 }
 
-#login:hover, #newPost:hover {
+.card .buttonLink:hover {
     background-color: var(--buttonHover);
     box-shadow: 0 0 8px var(--buttonGlow);
     transform: scale(1.05);

@@ -1,4 +1,4 @@
-@media (max-width: 699px) {
+@media (max-width: 768px) {
     #about {
         flex-direction: column;
         margin-bottom: 3em;
@@ -14,7 +14,7 @@
     }
 }
 
-@media (min-width: 700px) {
+@media (min-width: 769px) {
     #about {
         margin: 1.5em 3em 3em;
     }

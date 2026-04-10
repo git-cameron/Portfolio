@@ -1,10 +1,10 @@
-@media (max-width: 699px) {
+@media (max-width: 768px) {
     .card {
         margin: 1em 0;
     }
 }
 
-@media (min-width: 700px) {
+@media (min-width: 769px) {
     #timeLine {
         margin: 0 2em 2em;
     }
