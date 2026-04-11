@@ -1,3 +1,12 @@
+<?php
+    session_start();
+
+    if (!$_SESSION["admin"]) {
+        header("Location: /");
+        exit;
+    }
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>

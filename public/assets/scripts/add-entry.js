@@ -1,4 +1,5 @@
 document.querySelector("form").addEventListener("submit", validate);
+document.querySelector("form").addEventListener("reset", clear);
 
 function validate(e) {
     const title = document.getElementById("title");
@@ -23,4 +24,10 @@ function validate(e) {
     }
 
     if (!valid) e.preventDefault();
+}
+
+function clear(e) {
+    if (document.getElementById("title").value || document.getElementById("content").value) {
+        if (!confirm("Are you sure you want to clear?")) e.preventDefault();
+    }
 }

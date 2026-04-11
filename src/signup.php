@@ -1,7 +1,5 @@
 <?php
     session_start();
-    //$_SESSION["id"] = 1;
-    $_SESSION["name"] = "John Smith"
 ?>
 
 <!DOCTYPE html>
@@ -30,9 +28,9 @@
         <?php if (isset($_SESSION["id"])): ?>
             <section class="card infoCard">
                 <h2>Already Logged In</h2>
-                <p>Hi <?php echo $_SESSION["name"]; ?>, you are already logged in.</p>
+                <p>Hi <?php echo htmlspecialchars($_SESSION["name"]); ?>, you are already logged in.</p>
                 <div class="buttons">
-                    <a class="buttonLink" href="/">Home</a>
+                    <a class="buttonLink" href="/blog">Blog</a>
                     <a class="buttonLink" href="/logout">Logout</a>
                 </div>
             </section>
@@ -40,35 +38,42 @@
         <?php else: ?>
             <section class="card formCard">
                 <h2>Sign Up</h2>
-                    <form method="post" action="https://drusmannaeem.co.uk/process.php" novalidate>
-                        <div class="inputGroup">
-                            <label for="name">Name</label>
-                            <input type="text" id="name" name="name" placeholder="Name">
-                            <p class="errorMessage"></p>
-                        </div>
 
-                        <div class="inputGroup">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="email" placeholder="Email">
-                            <p class="errorMessage"></p>
-                        </div>
+                <?php if (isset($_SESSION["error"])): ?>
+                    <p class="errorMessage"><?php echo htmlspecialchars($_SESSION["error"]); unset($_SESSION["error"]); ?></p>
+                <?php endif; ?>
 
-                        <div class="inputGroup">
-                            <label for="password">Password</label>
-                            <input type="password" id="password" name="password" placeholder="Password">
-                            <p class="errorMessage"></p>
-                        </div>
+                <form method="post" action="/signup-process" novalidate>
+                    <div class="inputGroup">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Name">
+                        <p class="errorMessage"></p>
+                    </div>
 
-                        <div class="inputGroup">
-                            <label for="confirmPassword">Confirm Password</label>
-                            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm Password">
-                            <p class="errorMessage"></p>
-                        </div>
+                    <div class="inputGroup">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Email">
+                        <p class="errorMessage"></p>
+                    </div>
 
-                        <div class="buttons">
-                            <button type="submit">Sign Up</button>
-                        </div>
-                    </form>
+                    <div class="inputGroup">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="Password">
+                        <p class="errorMessage"></p>
+                    </div>
+
+                    <div class="inputGroup">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm Password">
+                        <p class="errorMessage"></p>
+                    </div>
+
+                    <div class="buttons">
+                        <button type="submit">Sign Up</button>
+                    </div>
+                    
+                    <p class="link">Already have an account? <a href="/login">Log in</a></p>
+                </form>
             </section>
         <?php endif; ?>
     </main>

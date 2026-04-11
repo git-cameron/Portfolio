@@ -77,7 +77,12 @@ label, .errorMessage {
     margin-left: 1em;
 }
 
-form .errorMessage {
+.card > .errorMessage {
+    margin-left: 0;
+    text-align: center;
+}
+
+.card .errorMessage {
     color: firebrick;
 }
 
@@ -109,10 +114,23 @@ button, .card .buttonLink {
     font-size: 1.2em;
     padding: 0.25em 1.5em;
     transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
-}
+}   
 
 button:hover, .card .buttonLink:hover {
     background-color: var(--buttonHover);
     box-shadow: 0 0 8px var(--buttonGlow);
     transform: scale(1.05);
+}
+
+.card .link {
+    text-align: center;
+}
+
+.link a {
+    color: var(--accent);
+}
+
+.link a:hover {
+    color: var(--buttonBorder);
+    text-decoration: underline;
 }

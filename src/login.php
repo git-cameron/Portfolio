@@ -1,4 +1,6 @@
-
+<?php
+    session_start();
+?>
 
 <!DOCTYPE html>
 <html lang="en">
@@ -23,26 +25,45 @@
     <?php include __DIR__."/partials/header.php"; ?>
 
     <main>
-        <section class="card formCard">
-            <h2>Login</h2>
-            <form method="post" action="https://drusmannaeem.co.uk/process.php" novalidate>
-                <div class="inputGroup">
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email" placeholder="Email">
-                    <p class="errorMessage"></p>
-                </div>
-
-                <div class="inputGroup">
-                    <label for="password">Password</label>
-                    <input type="password" id="password" name="password" placeholder="Password">
-                    <p class="errorMessage"></p>
-                </div>
-
+        <?php if (isset($_SESSION["id"])): ?>
+            <section class="card infoCard">
+                <h2>Already Logged In</h2>
+                <p>Hi <?php echo htmlspecialchars($_SESSION["name"]); ?>, you are already logged in.</p>
                 <div class="buttons">
-                    <button type="submit">Login</button>
+                    <a class="buttonLink" href="/blog">Blog</a>
+                    <a class="buttonLink" href="/logout">Logout</a>
                 </div>
-            </form>
-        </section>
+            </section>
+
+        <?php else: ?>
+            <section class="card formCard">
+                <h2>Login</h2>
+
+                <?php if (isset($_SESSION["error"])): ?>
+                    <p class="errorMessage"><?php echo htmlspecialchars($_SESSION["error"]); unset($_SESSION["error"]); ?></p>
+                <?php endif; ?>
+
+                <form method="post" action="/login-process" novalidate>
+                    <div class="inputGroup">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Email">
+                        <p class="errorMessage"></p>
+                    </div>
+
+                    <div class="inputGroup">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="Password">
+                        <p class="errorMessage"></p>
+                    </div>
+
+                    <div class="buttons">
+                        <button type="submit">Login</button>
+                    </div>
+
+                    <p class="link">Don't have an account? <a href="/signup">Sign up</a></p>
+                </form>
+            </section>
+        <?php endif; ?>
     </main>
 
     <?php include __DIR__."/partials/footer.php"; ?>
