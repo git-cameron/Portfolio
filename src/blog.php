@@ -5,9 +5,51 @@
 
     $stmt = $conn->prepare("SELECT posts.id, posts.title, posts.content, posts.created_at AS date, users.name AS author From posts LEFT JOIN users ON posts.user_id = users.id");
     $stmt->execute();
-    $posts = $stmt->get_result();
+    $posts = $stmt->get_result()->fetch_all(MYSQLI_ASSOC);
+    $posts = mergeSort($posts, "date");
     $stmt->close();
     $conn->close();
+
+
+    // AI sorting algorithm as required
+    function mergeSort(array $arr, string $key): array {
+        $n = count($arr);
+
+        // Base case: arrays with 0 or 1 element are already sorted
+        if ($n <= 1) {
+            return $arr;
+        }
+
+        // Split the array into two halves
+        $mid   = (int)($n / 2);
+        $left  = mergeSort(array_slice($arr, 0, $mid), $key);
+        $right = mergeSort(array_slice($arr, $mid), $key);
+
+        return merge($left, $right, $key);
+    }
+
+    function merge(array $left, array $right, string $key): array {
+        $sorted = [];
+        $i = 0;
+        $j = 0;
+
+        while ($i < count($left) && $j < count($right)) {
+            // Compare dates — strtotime converts date strings to Unix timestamps
+            if (strtotime($left[$i][$key]) >= strtotime($right[$j][$key])) {
+                $sorted[] = $left[$i];
+                $i++;
+            } else {
+                $sorted[] = $right[$j];
+                $j++;
+            }
+        }
+
+        // Append any remaining elements from either half
+        while ($i < count($left))  { $sorted[] = $left[$i++];  }
+        while ($j < count($right)) { $sorted[] = $right[$j++]; }
+
+        return $sorted;
+    }
 ?>
 
 <!DOCTYPE html>
@@ -33,11 +75,11 @@
     <main>
         <section id="blog">
             <h2>Blog Posts</h2>
-            <?php if ($posts->num_rows === 0): ?>
+            <?php if (count($posts) === 0): ?>
                 <p id="noPosts">No posts yet.</p>
             <?php else: ?>
                 <ol id="posts">
-                    <?php while ($post = $posts->fetch_assoc()): ?>
+                    <?php foreach($posts as $post): ?>
                         <li>
                             <article class="card">
                                 <div class="postHeader">
@@ -50,7 +92,7 @@
                                 <p class="content"><?php echo nl2br(htmlspecialchars($post["content"])); ?></p>
                             </article>
                         </li>
-                    <?php endwhile; ?>
+                    <?php endforeach ?>
                 </ol>
             <?php endif; ?>
         </section>
