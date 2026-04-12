@@ -1,0 +1,15 @@
+section {
+    font-size: 1.5em;
+    text-align: center;
+}
+
+section a {
+    color: var(--accent);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+section a:hover {
+    color: var(--buttonBorder);
+}
+

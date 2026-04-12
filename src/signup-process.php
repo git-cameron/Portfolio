@@ -48,6 +48,7 @@
     $stmt->bind_param("sss", $name, $email, $passwordHash);
     $stmt->execute();
     $stmt->close();
+    $conn->close();
 
     // login
     $_SESSION["id"] = $conn->insert_id;

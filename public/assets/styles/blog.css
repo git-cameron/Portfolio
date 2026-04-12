@@ -1,17 +1,16 @@
 @media (max-width: 768px) {
     main {
-        align-items: center;
         flex-direction: column;
         gap: 1em;
     }
 
     .postHeader {
         flex-direction: column;
-        margin-bottom: 0.5em;
     }
 
     #sideBar {
-        flex-direction: row;
+        align-self: center;
+        justify-content: center;
         margin-top: 0.5em;
         order: -1;
         padding: 0.75em;
@@ -41,6 +40,10 @@
         gap: 1em;
     }
 
+    .postMeta p {
+        text-align: right;
+    }
+
     #sideBar {
         flex: 0 0 auto;
         flex-direction: column;
@@ -59,15 +62,21 @@ main {
     display: flex;
 }
 
+#noPosts {
+    margin-top: 1em;
+    text-align: center;
+}
+
 #blog {
-    align-items: center;
     display: flex;
+    flex: 1;
     flex-direction: column;
     margin-bottom: 1em;
 }
 
 #blog h2 {
     font-size: 2em;
+    text-align: center;
 }
 
 #posts {
@@ -81,7 +90,10 @@ main {
 .postHeader {
     display: flex;
     justify-content: space-between;
-    width: 100%;
+}
+
+.postMeta p {
+    color: var(--textCaption);
 }
 
 #sideBar {

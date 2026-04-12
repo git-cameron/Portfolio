@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,6 +6,7 @@
     
     <link rel="stylesheet" href="/assets/styles/reset.css">
     <link rel="stylesheet" href="/assets/styles/default.css">
+    <link rel="stylesheet" href="/assets/styles/404.css">
     
     <title>Page Not Found</title>
 </head>
@@ -15,7 +15,11 @@
     <?php include __DIR__."/partials/header.php"; ?>
 
     <main>
-        <p>404 Page not found</p>
+        <section>
+            <p>404</p>
+            <p>Page not found</p>
+            <a href="/">Home</a>
+        </section>
     </main>
     
     <?php include __DIR__."/partials/footer.php"; ?>

@@ -24,6 +24,7 @@
     $stmt->execute();
     $user = $stmt->get_result()->fetch_assoc();
     $stmt->close();
+    $conn->close();
 
     // Login failed
     if (!$user || !password_verify($password, $user["password"])) {

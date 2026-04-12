@@ -1,7 +1,8 @@
 <?php
     session_start();
 
-    if (!$_SESSION["admin"]) {
+    if (!isset($_SESSION["id"]) || !$_SESSION["admin"]) {
+        http_response_code(403);
         header("Location: /");
         exit;
     }
@@ -32,7 +33,7 @@
     <main>
         <section class="card formCard">
             <h2>New Blog Post</h2>
-            <form method="post" action="https://drusmannaeem.co.uk/process.php">
+            <form method="post" action="/new-post-process">
                 <div class="inputGroup">
                     <label for="title">Title</label>
                     <input type="text" id="title" name="title" placeholder="Title">

@@ -132,5 +132,4 @@ button:hover, .card .buttonLink:hover {
 
 .link a:hover {
     color: var(--buttonBorder);
-    text-decoration: underline;
 }
