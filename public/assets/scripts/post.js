@@ -1,7 +1,5 @@
-document.querySelector("form").addEventListener("submit", validate);
-document.querySelector("form").addEventListener("reset", clear);
-
-function validate(e) {
+// Validate input for adding a comment
+document.getElementById("newComment").addEventListener("submit", function(e) {
     const comment = document.getElementById("newCommentContent");
 
     document.querySelectorAll(".errorMessage").forEach(e => e.textContent = "");
@@ -16,10 +14,20 @@ function validate(e) {
     }
 
     if (!valid) e.preventDefault();
-}
+});
 
-function clear(e) {
+
+// Confirm clearing of new coment content
+document.getElementById("newComment").addEventListener("reset", function(e) {
     if (document.getElementById("newCommentContent").value) {
         if (!confirm("Are you sure you want to clear?")) e.preventDefault();
     }
-}
+});
+
+
+// Confirm deletion of a comment
+document.querySelectorAll(".deleteComment").forEach(button => {
+    button.addEventListener("submit", function(e) {
+        if (!confirm("Are you sure you want to delete this comment?")) e.preventDefault();
+    });
+});

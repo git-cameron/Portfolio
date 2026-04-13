@@ -28,7 +28,7 @@
     $stmt->bind_param("iss", $_SESSION["id"], $title, $content);
     $stmt->execute();
     $stmt->close();
-    $conn->close();
 
-    header("Location: /blog");
+    header("Location: /post?id={$conn->insert_id}");
+    $conn->close();
     exit;

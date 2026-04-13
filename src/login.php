@@ -1,5 +1,6 @@
 <?php
     session_start();
+    $_SESSION["redirect"] = $_SERVER["HTTP_REFERER"] ?? "/";
 ?>
 
 <!DOCTYPE html>
@@ -26,7 +27,14 @@
 
     <main>
         <?php if (isset($_SESSION["id"])): ?>
-            <?php include __DIR__."/partials/logged-in.php"; ?>
+            <section class="card infoCard">
+                <h2>Already Logged In</h2>
+                <p>Hi <?php echo htmlspecialchars($_SESSION["name"]); ?>, you are already logged in.</p>
+                <div class="buttons">
+                    <a class="buttonLink" href="/blog">Blog</a>
+                    <a class="buttonLink" href="/logout">Log Out</a>
+                </div>
+            </section>
 
         <?php else: ?>
             <section class="card formCard">

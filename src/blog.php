@@ -3,7 +3,7 @@
 
     require_once __DIR__."/../config.php";
 
-    $stmt = $conn->prepare("SELECT posts.id, posts.title, posts.content, posts.created_at AS date, users.name AS author From posts LEFT JOIN users ON posts.user_id = users.id");
+    $stmt = $conn->prepare("SELECT posts.id, posts.title, posts.content, posts.created_at AS date, users.id AS userId, users.name AS author From posts LEFT JOIN users ON posts.user_id = users.id");
     $stmt->execute();
     $posts = $stmt->get_result()->fetch_all(MYSQLI_ASSOC);
     $posts = mergeSort($posts, "date");
@@ -62,7 +62,10 @@
     <link rel="stylesheet" href="/assets/styles/reset.css">
     <link rel="stylesheet" href="/assets/styles/default.css">
     <link rel="stylesheet" href="/assets/styles/card.css">
+    <link rel="stylesheet" href="/assets/styles/form.css">
     <link rel="stylesheet" href="/assets/styles/blog.css">
+
+    <script src="/assets/scripts/blog.js" defer></script>
 
     <title>Cameron - Blog</title>
 </head>
@@ -89,7 +92,24 @@
                                         <p class="date"><?php echo date("jS F Y, H:i T", strtotime($post["date"])); ?></p>
                                     </div>
                                 </div>
-                                <p class="content"><?php echo nl2br(htmlspecialchars($post["content"])); ?></p>
+                                
+                                <?php
+                                    $content = htmlspecialchars($post["content"]);
+                                    $break = strpos($content, "\n");
+                                    if ($break && $break < 200) $content = substr($content, 0, $break)."...";
+                                    else if (strlen($content) > 200) $content = substr($content, 0, 200)."...";
+                                ?>
+
+                                <p class="content"><?php echo nl2br($content); ?></p>
+
+                                <?php if(isset($_SESSION["id"]) && ($_SESSION["admin"] || $_SESSION["id"] === $post["userId"])): ?>
+                                    <form class="deletePost" method="post" action="/delete-post-process">
+                                        <input type="hidden" name="postId" value="<?php echo $post["id"]; ?>">
+                                        <div class="buttons">
+                                            <button type="submit">Delete</button>
+                                        </div>
+                                    </form>
+                                <?php endif; ?>
                             </article>
                         </li>
                     <?php endforeach ?>
@@ -97,7 +117,22 @@
             <?php endif; ?>
         </section>
 
-        <?php include __DIR__."/partials/sidebar.php"; ?>   
+        <aside id="sideBar" class="card">
+            <?php if(isset($_SESSION["id"])): ?>
+                <p><?php echo htmlspecialchars($_SESSION["name"]); ?></p>
+
+                <?php if($_SESSION["admin"]): ?>
+                    <a class="buttonLink" href="/new-post">+ New Post</a>
+                <?php endif; ?>
+                
+                <a class="buttonLink" href="/logout">Log Out</a>
+
+            <?php else: ?>
+            <p>Log in to comment</p>
+            <a class="buttonLink" href="/login">Login</a>
+            <a class="buttonLink" href="/signup">Sign Up</a>
+            <?php endif; ?>
+        </aside>
         
     </main> 
 

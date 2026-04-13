@@ -35,8 +35,10 @@
     }
 
     // login
+    $redirect = $_SESSION["redirect"] ?? "/";
+    unset($_SESSION["redirect"]);
     $_SESSION["id"] = $user["id"];
     $_SESSION["name"] = $user["name"];
     $_SESSION["admin"] = $user["is_admin"];
-    header("Location: /blog");
+    header("Location: {$redirect}");
     exit;

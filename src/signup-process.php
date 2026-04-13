@@ -51,9 +51,11 @@
     $stmt->close();
 
     // login
+    $redirect = $_SESSION["redirect"] ?? "/";
+    unset($_SESSION["redirect"]);
     $_SESSION["id"] = $conn->insert_id;
     $_SESSION["name"] = $name;
     $_SESSION["admin"] = 0;
     $conn->close();
-    header("Location: /blog");
+    header("Location: {$redirect}");
     exit;

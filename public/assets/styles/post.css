@@ -42,7 +42,9 @@
         flex-direction: column;
         margin-right: 1em;
         margin-top: 4.5em;
+        position: sticky;
         text-align: center;
+        top: 4.5em;
         width: 8em;
     }
 
@@ -111,6 +113,10 @@ main {
     list-style: none;
 }
 
+.deleteComment {
+    margin-top: 0.5em;
+}
+
 #sideBar {
     align-items: center;
     display: flex;
@@ -118,19 +124,7 @@ main {
 }
 
 #sideBar .buttonLink {
-    background-color: var(--bgCard);
-    border: 1px solid var(--buttonBorder);
-    border-radius: 1em;
-    color: var(--accent);
     font-size: 1em;
     padding-bottom: 0.25em;
     padding-top: 0.25em;
-    text-align: center;
-    transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
-}
-
-#sideBar .buttonLink:hover {
-    background-color: var(--buttonHover);
-    box-shadow: 0 0 8px var(--buttonGlow);
-    transform: scale(1.05);
 }

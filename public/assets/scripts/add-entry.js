@@ -1,7 +1,5 @@
-document.querySelector("form").addEventListener("submit", validate);
-document.querySelector("form").addEventListener("reset", clear);
-
-function validate(e) {
+// Validate input for adding a post
+document.querySelector("form").addEventListener("submit", function(e) {
     const title = document.getElementById("title");
     const content = document.getElementById("content");
 
@@ -24,10 +22,12 @@ function validate(e) {
     }
 
     if (!valid) e.preventDefault();
-}
+});
 
-function clear(e) {
+
+// Confirm clearing of post content
+document.querySelector("form").addEventListener("reset", function(e) {
     if (document.getElementById("title").value || document.getElementById("content").value) {
         if (!confirm("Are you sure you want to clear?")) e.preventDefault();
     }
-}
+});

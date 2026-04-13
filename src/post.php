@@ -18,7 +18,7 @@
     $post = $stmt->get_result()->fetch_assoc();
     $stmt->close();
 
-    $stmt = $conn->prepare("SELECT comments.id, comments.content, comments.created_at AS date, users.name AS author From comments LEFT JOIN users ON comments.user_id = users.id WHERE comments.post_id = ? ORDER BY comments.created_at DESC");
+    $stmt = $conn->prepare("SELECT comments.id, comments.content, comments.created_at AS date, users.id AS userId, users.name AS author From comments LEFT JOIN users ON comments.user_id = users.id WHERE comments.post_id = ? ORDER BY comments.created_at DESC");
     $stmt->bind_param("i", $postId);
     $stmt->execute();
     $comments = $stmt->get_result()->fetch_all(MYSQLI_ASSOC);
@@ -102,7 +102,17 @@
                                     <p class="author"><?php echo htmlspecialchars($comment["author"] ?? "Deleted User"); ?></p>
                                     <p class="date"><?php echo date("jS F Y, H:i T", strtotime($comment["date"])); ?></p>
                                 </div>
+
                                 <p class="content"><?php echo nl2br(htmlspecialchars($comment["content"])); ?></p>
+
+                                <?php if(isset($_SESSION["id"]) && ($_SESSION["admin"] || $_SESSION["id"] === $comment["userId"])): ?>
+                                    <form class="deleteComment" method="post" action="/delete-comment-process">
+                                        <input type="hidden" name="commentId" value="<?php echo $comment["id"]; ?>">
+                                        <div class="buttons">
+                                            <button type="submit">Delete</button>
+                                        </div>
+                                    </form>
+                                <?php endif; ?>
                             </li>
                         <?php endforeach ?>
                     </ol>
@@ -110,7 +120,24 @@
             </section>
         </section>
 
-        <?php include __DIR__."/partials/sidebar.php"; ?>   
+        <aside id="sideBar" class="card">            
+            <?php if(isset($_SESSION["id"])): ?>
+                <p><?php echo htmlspecialchars($_SESSION["name"]); ?></p>
+
+                <?php if($_SESSION["admin"]): ?>
+                    <a class="buttonLink" href="/new-post">+ New Post</a>
+                <?php endif; ?>
+                
+                <a class="buttonLink" href="/logout">Log Out</a>
+
+            <?php else: ?>
+            <p>Log in to comment</p>
+            <a class="buttonLink" href="/login">Login</a>
+            <a class="buttonLink" href="/signup">Sign Up</a>
+            <?php endif; ?>
+
+            <a class="buttonLink" href="/blog">Back</a>
+        </aside>
 
     </main>
 

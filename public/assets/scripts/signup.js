@@ -1,6 +1,5 @@
-document.querySelector("form").addEventListener("submit", validate);
-
-function validate(e) {
+// Validate input for signup
+document.querySelector("form").addEventListener("submit", function(e) {
     const name = document.getElementById("name");
     const email = document.getElementById("email");
     const password = document.getElementById("password");
@@ -44,4 +43,4 @@ function validate(e) {
     }
 
     if (!valid) e.preventDefault();
-}
+});
