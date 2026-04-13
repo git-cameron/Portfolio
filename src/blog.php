@@ -16,13 +16,11 @@
         $n = count($arr);
 
         // Base case: arrays with 0 or 1 element are already sorted
-        if ($n <= 1) {
-            return $arr;
-        }
+        if ($n <= 1) return $arr;
 
         // Split the array into two halves
-        $mid   = (int)($n / 2);
-        $left  = mergeSort(array_slice($arr, 0, $mid), $key);
+        $mid = (int)($n / 2);
+        $left = mergeSort(array_slice($arr, 0, $mid), $key);
         $right = mergeSort(array_slice($arr, $mid), $key);
 
         return merge($left, $right, $key);
@@ -45,8 +43,8 @@
         }
 
         // Append any remaining elements from either half
-        while ($i < count($left))  { $sorted[] = $left[$i++];  }
-        while ($j < count($right)) { $sorted[] = $right[$j++]; }
+        while ($i < count($left)) $sorted[] = $left[$i++];
+        while ($j < count($right)) $sorted[] = $right[$j++];
 
         return $sorted;
     }
@@ -83,10 +81,12 @@
                         <li>
                             <article class="card">
                                 <div class="postHeader">
-                                    <h3 class="cardTitle"><?php echo htmlspecialchars($post["title"]); ?></h3>
+                                    <h3 class="cardTitle">
+                                        <a href="/post?id=<?php echo $post["id"]; ?>"><?php echo htmlspecialchars($post["title"]); ?></a>
+                                    </h3>
                                     <div class="postMeta">
-                                        <p class="date"><?php echo date("jS F Y, H:i T", strtotime($post["date"])); ?></p>
                                         <p class="author"><?php echo htmlspecialchars($post["author"] ?? "Deleted User"); ?></p>
+                                        <p class="date"><?php echo date("jS F Y, H:i T", strtotime($post["date"])); ?></p>
                                     </div>
                                 </div>
                                 <p class="content"><?php echo nl2br(htmlspecialchars($post["content"])); ?></p>
@@ -97,22 +97,8 @@
             <?php endif; ?>
         </section>
 
-        <aside id="sideBar" class="card">
-            <?php if(isset($_SESSION["id"])): ?>
-                <p><?php echo htmlspecialchars($_SESSION["name"]); ?></p>
-
-                <?php if($_SESSION["admin"]): ?>
-                    <a class="buttonLink" href="/new-post">+ New Post</a>
-                <?php endif; ?>
-                
-                <a class="buttonLink" href="/logout">Log Out</a>
-
-            <?php else: ?>
-            <p>Log in to comment</p>
-            <a class="buttonLink" href="/login">Login</a>
-            <a class="buttonLink" href="/signup">Sign Up</a>
-            <?php endif; ?>
-        </aside>
+        <?php include __DIR__."/partials/sidebar.php"; ?>   
+        
     </main> 
 
     <?php include __DIR__."/partials/footer.php"; ?>    

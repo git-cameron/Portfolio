@@ -1,5 +1,6 @@
 <?php
     if ($_SERVER["REQUEST_METHOD"] !== "POST") {
+        http_response_code(405);
         header("Location: /");
         exit;
     }
@@ -8,7 +9,7 @@
 
     if (!isset($_SESSION["id"]) || !$_SESSION["admin"]) {
         http_response_code(403);
-        header("Location: /");
+        header("Location: /login");
         exit;
     }
 

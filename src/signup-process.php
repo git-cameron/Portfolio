@@ -1,5 +1,6 @@
 <?php
     if ($_SERVER["REQUEST_METHOD"] !== "POST") {
+        http_response_code(405);
         header("Location: /");
         exit;
     }
@@ -48,11 +49,11 @@
     $stmt->bind_param("sss", $name, $email, $passwordHash);
     $stmt->execute();
     $stmt->close();
-    $conn->close();
 
     // login
     $_SESSION["id"] = $conn->insert_id;
     $_SESSION["name"] = $name;
     $_SESSION["admin"] = 0;
+    $conn->close();
     header("Location: /blog");
     exit;

@@ -3,7 +3,7 @@
 
     if (!isset($_SESSION["id"]) || !$_SESSION["admin"]) {
         http_response_code(403);
-        header("Location: /");
+        header("Location: /login");
         exit;
     }
 ?>
@@ -33,6 +33,11 @@
     <main>
         <section class="card formCard">
             <h2>New Blog Post</h2>
+
+            <?php if (isset($_SESSION["error"])): ?>
+                <p class="errorMessage"><?php echo htmlspecialchars($_SESSION["error"]); unset($_SESSION["error"]); ?></p>
+            <?php endif; ?>
+
             <form method="post" action="/new-post-process">
                 <div class="inputGroup">
                     <label for="title">Title</label>

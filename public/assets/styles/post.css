@@ -1,0 +1,130 @@
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+        gap: 1em;
+    }
+
+    .postMeta {
+        flex-direction: column;
+    }
+
+    #sideBar {
+        align-self: center;
+        justify-content: center;
+        margin-top: 0.5em;
+        order: -1;
+        padding: 0.75em;
+    }
+
+    #sideBar .buttonLink {
+        padding: 1em;
+    }
+}
+
+@media (min-width: 769px) {
+    main {
+        align-items: flex-start;
+        gap: 3em;
+    }
+
+    #post {
+        margin-top: 1em;
+    }
+
+    #post h2, #postBody, #comments {
+        margin-left: 3rem;
+    }
+
+    .postMeta {
+        gap: 1em;
+    }
+
+    textarea {
+        resize: vertical;
+    }
+
+    #sideBar {
+        flex: 0 0 auto;
+        flex-direction: column;
+        margin-right: 1em;
+        margin-top: 4.5em;
+        text-align: center;
+        width: 8em;
+    }
+
+    #sideBar .buttonLink {
+        padding-left: 0;
+        padding-right: 0;
+        width: 90%;
+    }
+}
+
+main {
+    display: flex;
+}
+
+#post {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    margin-bottom: 1em;
+}
+
+#post h2 {
+    font-size: 2em;
+    text-align: center;
+}
+
+#postBody {
+    margin-top: 1em;
+}
+
+#post h3 {
+    border-left: 4px solid var(--accent);
+    font-size: 2em;
+    margin-bottom: 0.75em;
+    margin-top: 3rem;
+    padding-left: 0.5em;
+}
+
+.postMeta {
+    display: flex;
+    justify-content: space-between;
+}
+
+.postMeta p {
+    color: var(--textCaption);
+}
+
+#newComment {
+    box-sizing: border-box;
+    min-width: 100%;
+}
+
+#newCommentContent {
+    min-height: 5em;
+}
+
+#sideBar {
+    align-items: center;
+    display: flex;
+    gap: 1em;
+}
+
+#sideBar .buttonLink {
+    background-color: var(--bgCard);
+    border: 1px solid var(--buttonBorder);
+    border-radius: 1em;
+    color: var(--accent);
+    font-size: 1em;
+    padding-bottom: 0.25em;
+    padding-top: 0.25em;
+    text-align: center;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+#sideBar .buttonLink:hover {
+    background-color: var(--buttonHover);
+    box-shadow: 0 0 8px var(--buttonGlow);
+    transform: scale(1.05);
+}

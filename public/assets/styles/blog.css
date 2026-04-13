@@ -16,7 +16,7 @@
         padding: 0.75em;
     }
 
-    .card .buttonLink {
+    #sideBar .buttonLink {
         padding: 1em;
     }
 }
@@ -53,7 +53,7 @@
         width: 8em;
     }
 
-    .card .buttonLink {
+    #sideBar .buttonLink {
         width: 90%;
     }
 }
@@ -102,7 +102,7 @@ main {
     gap: 1em;
 }
 
-.card .buttonLink {
+#sideBar .buttonLink {
     background-color: var(--bgCard);
     border: 1px solid var(--buttonBorder);
     border-radius: 1em;
@@ -113,7 +113,7 @@ main {
     transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
 }
 
-.card .buttonLink:hover {
+#sideBar .buttonLink:hover {
     background-color: var(--buttonHover);
     box-shadow: 0 0 8px var(--buttonGlow);
     transform: scale(1.05);
