@@ -4,7 +4,7 @@
     }
 
     textarea {
-        resize: none;
+        resize: vertical;
     }
 }
 
@@ -56,6 +56,7 @@ input, label {
 
 textarea {
     box-sizing: border-box;
+    max-width: 100%;
     min-height: 200px;
     min-width: 100%;
 }

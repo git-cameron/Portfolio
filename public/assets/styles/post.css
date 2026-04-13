@@ -13,7 +13,8 @@
         justify-content: center;
         margin-top: 0.5em;
         order: -1;
-        padding: 0.75em;
+        padding-bottom: 0.75em;
+        padding-top: 0.75em;
     }
 
     #sideBar .buttonLink {
@@ -28,19 +29,12 @@
     }
 
     #post {
+        margin-left: 3em;
         margin-top: 1em;
-    }
-
-    #post h2, #postBody, #comments {
-        margin-left: 3rem;
     }
 
     .postMeta {
         gap: 1em;
-    }
-
-    textarea {
-        resize: vertical;
     }
 
     #sideBar {
@@ -101,8 +95,20 @@ main {
     min-width: 100%;
 }
 
+#newComment label, #noComments {
+    text-align: center;
+}
+
 #newCommentContent {
     min-height: 5em;
+    resize: vertical;
+}
+
+#comments ol {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    list-style: none;
 }
 
 #sideBar {
