@@ -27,7 +27,7 @@
         exit;
     }
 
-    require_once __DIR__."/../config.php";
+    require_once CONFIG;
 
     $stmt = $conn->prepare("INSERT INTO comments (post_id, user_id, content) VALUES (?, ?, ?)");
     $stmt->bind_param("iis", $postId, $_SESSION["id"], $content);

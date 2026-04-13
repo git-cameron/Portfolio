@@ -16,7 +16,7 @@
 </head>
 
 <body>
-    <?php include __DIR__."/partials/header.php"; ?>
+    <?php include PARTIALS."header.php"; ?>
 
     <main>
         <section id="timeLine">
@@ -64,6 +64,6 @@
         </section>
     </main>
 
-    <?php include __DIR__."/partials/footer.php"; ?>    
+    <?php include PARTIALS."footer.php"; ?>    
 </body>
 </html>

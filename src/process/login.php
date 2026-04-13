@@ -17,7 +17,7 @@
         exit;
     }
 
-    require_once __DIR__."/../config.php";
+    require_once CONFIG;
 
     // Get user details
     $stmt = $conn->prepare("SELECT id, name, password, is_admin FROM users WHERE email = ?");

@@ -22,7 +22,7 @@
         exit;
     }
 
-    require_once __DIR__."/../config.php";
+    require_once CONFIG;
 
     $stmt = $conn->prepare("INSERT INTO posts (user_id, title, content) VALUES (?, ?, ?)");
     $stmt->bind_param("iss", $_SESSION["id"], $title, $content);

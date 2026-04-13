@@ -28,7 +28,7 @@
 </head>
 
 <body>
-    <?php include __DIR__."/partials/header.php"; ?>
+    <?php include PARTIALS."header.php"; ?>
 
     <main>
         <section class="card formCard">
@@ -38,7 +38,7 @@
                 <p class="errorMessage"><?php echo htmlspecialchars($_SESSION["error"]); unset($_SESSION["error"]); ?></p>
             <?php endif; ?>
 
-            <form method="post" action="/new-post-process">
+            <form method="post" action="/process/new-post">
                 <div class="inputGroup">
                     <label for="title">Title</label>
                     <input type="text" id="title" name="title" placeholder="Title">
@@ -59,6 +59,6 @@
         </section>
     </main>
 
-    <?php include __DIR__."/partials/footer.php"; ?>
+    <?php include PARTIALS."footer.php"; ?>
 </body>
 </html>

@@ -16,7 +16,7 @@
 </head>
 
 <body>
-    <?php $title = "Cameron Dennis"; include __DIR__."/partials/header.php"; ?>
+    <?php $title = "Cameron Dennis"; include PARTIALS."header.php"; ?>
 
     <main>
         <section id="about" class="card">
@@ -79,6 +79,6 @@
         </section>
     </main>
     
-    <?php include __DIR__."/partials/footer.php"; ?>
+    <?php include PARTIALS."footer.php"; ?>
 </body>
 </html>

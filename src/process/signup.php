@@ -27,7 +27,7 @@
         exit;
     }
 
-    require_once __DIR__."/../config.php";
+    require_once CONFIG;
 
     // Check if user with email already exists
     $stmt = $conn->prepare("SELECT id FROM users WHERE email = ?");

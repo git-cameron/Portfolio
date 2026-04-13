@@ -20,7 +20,7 @@
         exit;
     }
 
-    require_once __DIR__."/../config.php";
+    require_once CONFIG;
 
     $stmt = $conn->prepare("SELECT user_id From posts WHERE id = ?");
     $stmt->bind_param("i", $postId);

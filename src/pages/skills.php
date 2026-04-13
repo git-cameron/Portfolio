@@ -15,7 +15,7 @@
 </head>
 
 <body>
-    <?php include __DIR__."/partials/header.php"; ?>
+    <?php include PARTIALS."header.php"; ?>
 
     <main>
         <p id="subTitle">Languages, libraries and tools I have used throughout my studies and projects.</p>
@@ -179,6 +179,6 @@
         </section>
     </main>
 
-    <?php include __DIR__."/partials/footer.php"; ?>    
+    <?php include PARTIALS."footer.php"; ?>    
 </body>
 </html>

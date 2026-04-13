@@ -1,7 +1,7 @@
 <?php
     session_start();
 
-    require_once __DIR__."/../config.php";
+    require_once CONFIG;
 
     $stmt = $conn->prepare("SELECT posts.id, posts.title, posts.content, posts.created_at AS date, users.id AS userId, users.name AS author From posts LEFT JOIN users ON posts.user_id = users.id");
     $stmt->execute();
@@ -71,7 +71,7 @@
 </head>
 
 <body>
-    <?php include __DIR__."/partials/header.php"; ?>
+    <?php include PARTIALS."header.php"; ?>
 
     <main>
         <section id="blog">
@@ -103,7 +103,7 @@
                                 <p class="content"><?php echo nl2br($content); ?></p>
 
                                 <?php if(isset($_SESSION["id"]) && ($_SESSION["admin"] || $_SESSION["id"] === $post["userId"])): ?>
-                                    <form class="deletePost" method="post" action="/delete-post-process">
+                                    <form class="deletePost" method="post" action="/process/delete-post">
                                         <input type="hidden" name="postId" value="<?php echo $post["id"]; ?>">
                                         <div class="buttons">
                                             <button type="submit">Delete</button>
@@ -136,6 +136,6 @@
         
     </main> 
 
-    <?php include __DIR__."/partials/footer.php"; ?>    
+    <?php include PARTIALS."footer.php"; ?>    
 </body>
 </html>

@@ -10,7 +10,7 @@
         exit;
     }
 
-    require_once __DIR__."/../config.php";
+    require_once CONFIG;
 
     $stmt = $conn->prepare("SELECT posts.id, posts.title, posts.content, posts.created_at AS date, users.name AS author From posts LEFT JOIN users ON posts.user_id = users.id WHERE posts.id = ?");
     $stmt->bind_param("i", $postId);
@@ -55,7 +55,7 @@
 </head>
 
 <body>
-    <?php include __DIR__."/partials/header.php"; ?>
+    <?php include PARTIALS."header.php"; ?>
 
     <main>
         <section id="post">
@@ -77,7 +77,7 @@
                         <p class="errorMessage"><?php echo htmlspecialchars($_SESSION["error"]); unset($_SESSION["error"]); ?></p>
                     <?php endif; ?>
 
-                    <form id="newComment" class="card formCard" method="post" action="/comment-process">
+                    <form id="newComment" class="card formCard" method="post" action="/process/new-comment">
                         <input type="hidden" name="postId" value="<?php echo $post["id"]; ?>">
                         <div class="inputGroup">
                             <label for="newCommentContent">Add a comment</label>
@@ -106,7 +106,7 @@
                                 <p class="content"><?php echo nl2br(htmlspecialchars($comment["content"])); ?></p>
 
                                 <?php if(isset($_SESSION["id"]) && ($_SESSION["admin"] || $_SESSION["id"] === $comment["userId"])): ?>
-                                    <form class="deleteComment" method="post" action="/delete-comment-process">
+                                    <form class="deleteComment" method="post" action="/process/delete-comment">
                                         <input type="hidden" name="commentId" value="<?php echo $comment["id"]; ?>">
                                         <div class="buttons">
                                             <button type="submit">Delete</button>
@@ -141,6 +141,6 @@
 
     </main>
 
-    <?php include __DIR__."/partials/footer.php"; ?>
+    <?php include PARTIALS."footer.php"; ?>
 </body>
 </html>
