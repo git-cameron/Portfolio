@@ -1,6 +1,7 @@
 <?php
     session_start();
-    if (!isset($_SESSION["redirect"])) $_SESSION["redirect"] = $_SERVER["HTTP_REFERER"] ?? "/";
+    $redirect = $_SERVER["HTTP_REFERER"] ?? "/";
+    if (!str_contains($redirect, "/login") && !str_contains($redirect, "/signup")) $_SESSION["redirect"] = $redirect;
 ?>
 
 <!DOCTYPE html>
@@ -32,7 +33,7 @@
                 <p>Hi <?php echo htmlspecialchars($_SESSION["name"]); ?>, you are already logged in.</p>
                 <div class="buttons">
                     <a class="buttonLink" href="/blog">Blog</a>
-                    <a class="buttonLink" href="/logout">Log Out</a>
+                    <a class="buttonLink" href="/process/logout">Log Out</a>
                 </div>
             </section>
 

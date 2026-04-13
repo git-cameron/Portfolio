@@ -125,7 +125,7 @@
                     <a class="buttonLink" href="/new-post">+ New Post</a>
                 <?php endif; ?>
                 
-                <a class="buttonLink" href="/logout">Log Out</a>
+                <a class="buttonLink" href="/process/logout">Log Out</a>
 
             <?php else: ?>
             <p>Log in to comment</p>
