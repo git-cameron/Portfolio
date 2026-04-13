@@ -6,7 +6,7 @@
     // Invalid post id
     if (!$postId || !is_numeric($postId)) {
         http_response_code(404);
-        require __DIR__."/404.php";
+        require PAGES."404.php";
         exit;
     }
 
@@ -29,7 +29,7 @@
     // Post not found
     if (!$post) {
         http_response_code(404);
-        require __DIR__."/404.php";
+        require PAGES."404.php";
         exit;
     }
 ?>
