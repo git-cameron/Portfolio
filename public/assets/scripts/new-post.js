@@ -3,7 +3,6 @@ document.querySelector("form").addEventListener("submit", function(e) {
     const title = document.getElementById("title");
     const content = document.getElementById("content");
 
-
     document.querySelectorAll(".errorMessage").forEach(e => e.textContent = "");
     document.querySelectorAll(".inputError").forEach(e => e.classList.remove("inputError"));
 

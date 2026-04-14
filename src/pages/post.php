@@ -124,19 +124,20 @@
             <?php if(isset($_SESSION["id"])): ?>
                 <p><?php echo htmlspecialchars($_SESSION["name"]); ?></p>
 
-                <?php if($_SESSION["admin"]): ?>
-                    <a class="buttonLink" href="/new-post">+ New Post</a>
-                <?php endif; ?>
-                
-                <a class="buttonLink" href="/process/logout">Log Out</a>
+                <div class="sideButtons">
+                    <?php if($_SESSION["admin"]): ?>
+                        <a class="buttonLink" href="/new-post">+ New Post</a>
+                    <?php endif; ?>
+                    <a class="buttonLink" href="/process/logout">Log Out</a>
 
             <?php else: ?>
-            <p>Log in to comment</p>
-            <a class="buttonLink" href="/login">Login</a>
-            <a class="buttonLink" href="/signup">Sign Up</a>
+                <p>Log in to comment</p>
+                <div class="sideButtons">
+                    <a class="buttonLink" href="/login">Login</a>
+                    <a class="buttonLink" href="/signup">Sign Up</a>
             <?php endif; ?>
-
-            <a class="buttonLink" href="/blog">Back</a>
+                    <a class="buttonLink" href="/blog">Back</a>
+                </div>
         </aside>
 
     </main>

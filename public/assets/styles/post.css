@@ -12,6 +12,7 @@
         align-self: center;
         justify-content: center;
         margin-top: 0.5em;
+        max-width: calc(100% - 3em);
         order: -1;
         padding-bottom: 0.75em;
         padding-top: 0.75em;
@@ -37,15 +38,26 @@
         gap: 1em;
     }
 
+    .author {
+        min-width: 0;
+    }
+
+    .date {
+        text-align: right;
+    }
+
     #sideBar {
         flex: 0 0 auto;
-        flex-direction: column;
         margin-right: 1em;
         margin-top: 4.5em;
         position: sticky;
         text-align: center;
         top: 4.5em;
         width: 8em;
+    }
+
+    #sideBar .sideButtons {
+        flex-direction: column;
     }
 
     #sideBar .buttonLink {
@@ -64,10 +76,12 @@ main {
     flex: 1;
     flex-direction: column;
     margin-bottom: 1em;
+    min-width: 0;
 }
 
 #post h2 {
     font-size: 2em;
+    overflow-wrap: break-word;
     text-align: center;
 }
 
@@ -120,7 +134,23 @@ main {
 #sideBar {
     align-items: center;
     display: flex;
+    flex-direction: column;
     gap: 1em;
+    text-align: center;
+}
+
+#sideBar p {
+    overflow-wrap: break-word;
+    max-width: 100%;
+    min-width: 0;
+}
+
+#sideBar .sideButtons {
+    align-items: center;
+    display: flex;
+    gap: 1em;
+    justify-content: center;
+    width: 100%;
 }
 
 #sideBar .buttonLink {

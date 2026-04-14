@@ -12,6 +12,7 @@
         align-self: center;
         justify-content: center;
         margin-top: 0.5em;
+        max-width: calc(100% - 3em);
         order: -1;
         padding-bottom: 0.75em;
         padding-top: 0.75em;
@@ -38,19 +39,31 @@
         gap: 1em;
     }
 
+    .postHeader .cardTitle {
+        min-width: 0;
+    }
+
+    .postMeta {
+        max-width: 30%;
+        min-width: 6em;
+    }    
+
     .postMeta p {
         text-align: right;
     }
 
     #sideBar {
         flex: 0 0 auto;
-        flex-direction: column;
         margin-right: 1em;
         margin-top: 4.5em;
         position: sticky;
         text-align: center;
         top: 4.5em;
         width: 8em;
+    }
+
+    #sideBar .sideButtons {
+        flex-direction: column;
     }
 
     #sideBar .buttonLink {
@@ -74,6 +87,7 @@ main {
     flex-direction: column;
     gap: 1em;
     margin-bottom: 1em;
+    min-width: 0;
 }
 
 #blog h2 {
@@ -104,7 +118,23 @@ main {
 #sideBar {
     align-items: center;
     display: flex;
+    flex-direction: column;
     gap: 1em;
+    text-align: center;
+}
+
+#sideBar p {
+    overflow-wrap: break-word;
+    max-width: 100%;
+    min-width: 0;
+}
+
+#sideBar .sideButtons {
+    align-items: center;
+    display: flex;
+    gap: 1em;
+    justify-content: center;
+    width: 100%;
 }
 
 #sideBar .buttonLink {

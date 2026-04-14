@@ -48,13 +48,13 @@
                 <form method="post" action="/process/signup" novalidate>
                     <div class="inputGroup">
                         <label for="name">Name</label>
-                        <input type="text" id="name" name="name" placeholder="Name">
+                        <input type="text" id="name" name="name" placeholder="Name" maxlength="100">
                         <p class="errorMessage"></p>
                     </div>
 
                     <div class="inputGroup">
                         <label for="email">Email</label>
-                        <input type="email" id="email" name="email" placeholder="Email">
+                        <input type="email" id="email" name="email" placeholder="Email" maxlength="255">
                         <p class="errorMessage"></p>
                     </div>
 

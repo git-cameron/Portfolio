@@ -96,8 +96,8 @@
                                 <?php
                                     $content = htmlspecialchars($post["content"]);
                                     $break = strpos($content, "\n");
-                                    if ($break && $break < 200) $content = substr($content, 0, $break)."...";
-                                    else if (strlen($content) > 200) $content = substr($content, 0, 200)."...";
+                                    if ($break && $break <= 255) $content = substr($content, 0, $break)."...";
+                                    else if (strlen($content) > 255) $content = substr($content, 0, 255)."...";
                                 ?>
 
                                 <p class="content"><?php echo nl2br($content); ?></p>
@@ -121,16 +121,19 @@
             <?php if(isset($_SESSION["id"])): ?>
                 <p><?php echo htmlspecialchars($_SESSION["name"]); ?></p>
 
-                <?php if($_SESSION["admin"]): ?>
-                    <a class="buttonLink" href="/new-post">+ New Post</a>
-                <?php endif; ?>
-                
-                <a class="buttonLink" href="/process/logout">Log Out</a>
+                <div class="sideButtons">
+                    <?php if($_SESSION["admin"]): ?>
+                        <a class="buttonLink" href="/new-post">+ New Post</a>
+                    <?php endif; ?>  
+                    <a class="buttonLink" href="/process/logout">Log Out</a>
+                </div>
 
             <?php else: ?>
             <p>Log in to comment</p>
-            <a class="buttonLink" href="/login">Login</a>
-            <a class="buttonLink" href="/signup">Sign Up</a>
+            <div class="sideButtons">
+                <a class="buttonLink" href="/login">Login</a>
+                <a class="buttonLink" href="/signup">Sign Up</a>
+            </div>
             <?php endif; ?>
         </aside>
         

@@ -48,7 +48,7 @@
                 <form method="post" action="/process/login" novalidate>
                     <div class="inputGroup">
                         <label for="email">Email</label>
-                        <input type="email" id="email" name="email" placeholder="Email">
+                        <input type="email" id="email" name="email" placeholder="Email" maxlength="255">
                         <p class="errorMessage"></p>
                     </div>
 

@@ -3,9 +3,9 @@
     border: 1px solid var(--border);
     border-radius: 50px;
     box-shadow: 0 10px 25px var(--shadow);
+    overflow-wrap: break-word;
     padding: 1.5em;
     transition: box-shadow 0.2s ease, transform 0.2s ease;
-    word-wrap: break-word;
 }
 
 .card:hover {

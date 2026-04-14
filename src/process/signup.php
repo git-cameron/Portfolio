@@ -17,8 +17,16 @@
         $_SESSION["error"] = "Please fill in all details.";
         header("Location: /signup");
         exit;
+    } else if (strlen($name) > 100) {
+        $_SESSION["error"] = "Name is too long.";
+        header("Location: /signup");
+        exit;
     } else if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
         $_SESSION["error"] = "Please enter a valid email.";
+        header("Location: /signup");
+        exit;
+    } else if (strlen($email) > 255) {
+        $_SESSION["error"] = "Email is too long.";
         header("Location: /signup");
         exit;
     } else if ($password !== $confirmPassword) {

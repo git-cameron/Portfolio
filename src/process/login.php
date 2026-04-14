@@ -15,6 +15,10 @@
         $_SESSION["error"] = "Please fill in all details.";
         header("Location: /login");
         exit;
+    } else if (strlen($email) > 255) {
+        $_SESSION["error"] = "Email is too long.";
+        header("Location: /login");
+        exit;
     }
 
     require_once CONFIG;

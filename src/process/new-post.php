@@ -20,6 +20,10 @@
         $_SESSION["error"] = "Please fill in all details.";
         header("Location: /new-post");
         exit;
+    } else if (strlen($title) > 255) {
+        $_SESSION["error"] = "Title is too long.";
+        header("Location: /new-post");
+        exit;
     }
 
     require_once CONFIG;

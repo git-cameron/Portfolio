@@ -29,6 +29,18 @@
 
     require_once CONFIG;
 
+    $stmt = $conn->prepare("SELECT id From posts WHERE id = ?");
+    $stmt->bind_param("i", $postId);
+    $stmt->execute();
+    $post = $stmt->get_result()->fetch_assoc();
+    $stmt->close();
+
+    // Post does not exist
+    if (!$post) {
+        header("Location: /");
+        exit;
+    }
+
     $stmt = $conn->prepare("INSERT INTO comments (post_id, user_id, content) VALUES (?, ?, ?)");
     $stmt->bind_param("iis", $postId, $_SESSION["id"], $content);
     $stmt->execute();

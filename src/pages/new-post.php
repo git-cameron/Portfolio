@@ -22,7 +22,7 @@
     <link rel="stylesheet" href="/assets/styles/card.css">
     <link rel="stylesheet" href="/assets/styles/form.css">
 
-    <script src="/assets/scripts/add-entry.js" defer></script>
+    <script src="/assets/scripts/new-post.js" defer></script>
 
     <title>Cameron - New Post</title>
 </head>
@@ -41,7 +41,7 @@
             <form method="post" action="/process/new-post">
                 <div class="inputGroup">
                     <label for="title">Title</label>
-                    <input type="text" id="title" name="title" placeholder="Title">
+                    <input type="text" id="title" name="title" placeholder="Title" maxlength="255">
                     <p class="errorMessage"></p>
                 </div>
 
