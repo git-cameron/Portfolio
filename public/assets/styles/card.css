@@ -20,7 +20,7 @@
 .card p, .card li {
     color: var(--textSecondary);
     font-size: 1.2em;
-    line-height: 1.5;
+    line-height: 1.5em;
 }
 
 .card a {
@@ -41,4 +41,9 @@
     text-decoration-skip-ink: none;
     text-decoration-thickness: 2px;
     text-underline-offset: 0.25em;
+}
+
+.cardTitle a {
+    color: var(--textPrimary);
+    text-decoration-color: var(--accent);
 }

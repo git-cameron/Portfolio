@@ -96,11 +96,12 @@
                                 <?php
                                     $content = htmlspecialchars($post["content"]);
                                     $break = strpos($content, "\n");
-                                    if ($break && $break <= 255) $content = substr($content, 0, $break)."...";
-                                    else if (strlen($content) > 255) $content = substr($content, 0, 255)."...";
+                                    if ($break && $break <= 255) $content = substr($content, 0, $break);
+                                    else if (strlen($content) > 255) $content = substr($content, 0, 255);
                                 ?>
 
                                 <p class="content"><?php echo nl2br($content); ?></p>
+                                <a class="readMore" href="/post?id=<?php echo $post["id"]; ?>">Read more</a>
 
                                 <?php if(isset($_SESSION["id"]) && ($_SESSION["admin"] || $_SESSION["id"] === $post["userId"])): ?>
                                     <form class="deletePost" method="post" action="/process/delete-post">

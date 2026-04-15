@@ -98,8 +98,3 @@
 #preview li {
     display: contents;
 }
-
-.cardTitle a {
-    color: var(--textPrimary);
-    text-decoration-color: var(--accent);
-}

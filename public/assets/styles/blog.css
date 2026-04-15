@@ -45,7 +45,7 @@
 
     .postMeta {
         max-width: 30%;
-        min-width: 6em;
+        min-width: 8em;
     }    
 
     .postMeta p {
@@ -109,6 +109,17 @@ main {
 
 .postMeta p {
     color: var(--textCaption);
+    font-size: 1em;
+    line-height: 1.2em;
+}
+
+.card .readMore {
+    color: var(--accent);
+    line-height: 1.2em;
+}
+
+.card .readMore:hover {
+    color: var(--buttonBorder);
 }
 
 .deletePost {
