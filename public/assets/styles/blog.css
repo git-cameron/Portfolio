@@ -21,6 +21,10 @@
     #sideBar .buttonLink {
         padding: 1em;
     }
+
+    #monthForm {
+        flex-direction: row;
+    }
 }
 
 @media (min-width: 769px) {
@@ -152,4 +156,14 @@ main {
     font-size: 1em;
     padding-bottom: 0.25em;
     padding-top: 0.25em;
+}
+
+#monthForm {
+    align-items: center;
+    gap: 0.5em;
+}
+
+#sideBar label {
+    color: var(--textSecondary);
+    margin-left: 0;
 }

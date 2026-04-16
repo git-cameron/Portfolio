@@ -116,10 +116,27 @@ button, .card .buttonLink {
     transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
 }   
 
+select {
+    background-color: var(--bgCard);
+    border: 1px solid var(--buttonBorder);
+    border-radius: 1em;
+    color: var(--accent);
+    padding: 0.25em;
+    text-align: center;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+select:hover, select:open {
+    cursor: pointer;
+}
+
 button:hover, .card .buttonLink:hover {
+    transform: scale(1.05);
+}
+
+button:hover, .card .buttonLink:hover, select:hover, select:open {
     background-color: var(--buttonHover);
     box-shadow: 0 0 8px var(--buttonGlow);
-    transform: scale(1.05);
 }
 
 .card .link {

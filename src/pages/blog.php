@@ -3,7 +3,19 @@
 
     require_once CONFIG;
 
-    $stmt = $conn->prepare("SELECT posts.id, posts.title, posts.content, posts.created_at AS date, users.id AS userId, users.name AS author From posts LEFT JOIN users ON posts.user_id = users.id");
+    // Earliest post date
+    $stmt = $conn->prepare("SELECT MIN(created_at) AS date FROM posts");
+    $stmt->execute();
+    $firstDate = $stmt->get_result()->fetch_assoc()["date"];
+    $stmt->close();
+
+    // Month filtering
+    $monthFilter = $_GET["month"] ?? null;
+    if ($monthFilter) {
+        $stmt = $conn->prepare("SELECT posts.id, posts.title, posts.content, posts.created_at AS date, users.id AS userId, users.name AS author From posts LEFT JOIN users ON posts.user_id = users.id WHERE DATE_FORMAT(posts.created_at, \"%Y-%m\") = ?");
+        $stmt->bind_param("s", $monthFilter);
+    } else $stmt = $conn->prepare("SELECT posts.id, posts.title, posts.content, posts.created_at AS date, users.id AS userId, users.name AS author From posts LEFT JOIN users ON posts.user_id = users.id");
+
     $stmt->execute();
     $posts = $stmt->get_result()->fetch_all(MYSQLI_ASSOC);
     $posts = mergeSort($posts, "date");
@@ -136,6 +148,25 @@
                 <a class="buttonLink" href="/signup">Sign Up</a>
             </div>
             <?php endif; ?>
+
+            <form id="monthForm" method="get">
+                <label for="monthSelect">Month</label>
+                <select id="monthSelect" name="month">
+                    <option value="all">All</option>
+                    <?php
+                        $start = new DateTime($firstDate);
+                        $end = new DateTime();
+                        $interval = new DateInterval("P1M");
+                        $period = array_reverse(iterator_to_array(new DatePeriod($start, $interval, $end)));
+                        foreach ($period as $date) {
+                            $value = $date->format("Y-m");
+                            $label = $date->format("F Y");
+                            $selected = $value === $monthFilter ? "selected" : "";
+                            echo "<option value=\"{$value}\" {$selected}>{$label}</option>";
+                        }
+                    ?>
+                </select>
+            </form>
         </aside>
         
     </main> 
