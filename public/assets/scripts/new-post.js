@@ -1,10 +1,16 @@
+// Remove all error messages
+function clearErrors() {
+    document.querySelectorAll(".errorMessage").forEach(e => e.textContent = "");
+    document.querySelectorAll(".inputError").forEach(e => e.classList.remove("inputError"));
+}
+
+
 // Validate input for adding a post
 document.querySelector("form").addEventListener("submit", function(e) {
     const title = document.getElementById("title");
     const content = document.getElementById("content");
 
-    document.querySelectorAll(".errorMessage").forEach(e => e.textContent = "");
-    document.querySelectorAll(".inputError").forEach(e => e.classList.remove("inputError"));
+    clearErrors()
 
     let valid = true;
 
@@ -28,5 +34,6 @@ document.querySelector("form").addEventListener("submit", function(e) {
 document.querySelector("form").addEventListener("reset", function(e) {
     if (document.getElementById("title").value || document.getElementById("content").value) {
         if (!confirm("Are you sure you want to clear?")) e.preventDefault();
+        else clearErrors();
     }
 });

@@ -1,7 +1,3 @@
-CREATE DATABASE portfolio CHARACTER SET utf8mb4 COLLATE utf8mb4_uca1400_ai_ci;
-
-USE portfolio;
-
 CREATE TABLE users (
     id INT PRIMARY KEY AUTO_INCREMENT,
     name VARCHAR(100) NOT NULL,

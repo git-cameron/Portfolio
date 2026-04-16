@@ -41,13 +41,13 @@
             <ul>
                 <li>
                     <article class="card jump">
-                        <h3 class="cardTitle"><a href="/blog">Blog</a></h3>
+                        <h3 class="cardTitle"><a href="/portfolio">Portfolio</a></h3>
                         <p>
-                            A collection of my thoughts on Computer Science, technology, and my experience as an undergraduate student.
+                            A collection of personal projects demonstrating my interests and development within Computer Science.
                         </p>
                     </article>
                 </li>
-
+            
                 <li>
                     <article class="card jump">
                         <h3 class="cardTitle"><a href="/education">Education</a></h3>
@@ -56,21 +56,21 @@
                         </p>
                     </article>
                 </li>
-
-                <li>
-                    <article class="card jump">
-                        <h3 class="cardTitle"><a href="/portfolio">Portfolio</a></h3>
-                        <p>
-                            A collection of personal projects demonstrating my interests and development within Computer Science.
-                        </p>
-                    </article>
-                </li>
-
+            
                 <li>
                     <article class="card jump">
                         <h3 class="cardTitle"><a href="/skills">Skills</a></h3>
                         <p>
                             A summary of the languages, libraries and tools I have used throughout my studies and projects.
+                        </p>
+                    </article>
+                </li>
+                
+                <li>
+                    <article class="card jump">
+                        <h3 class="cardTitle"><a href="/blog">Blog</a></h3>
+                        <p>
+                            A collection of my thoughts on Computer Science, technology, and my experience as an undergraduate student.
                         </p>
                     </article>
                 </li>
