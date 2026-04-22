@@ -155,7 +155,7 @@
                     <option value="all">All</option>
                     <?php
                         $start = new DateTime($firstDate);
-                        $end = new DateTime();
+                        $end = new DateTime("last day of this month");
                         $interval = new DateInterval("P1M");
                         $period = array_reverse(iterator_to_array(new DatePeriod($start, $interval, $end)));
                         foreach ($period as $date) {
