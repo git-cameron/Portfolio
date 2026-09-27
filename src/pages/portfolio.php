@@ -36,6 +36,8 @@
                                 <ul class="tags">
                                     <li><img src="/assets/images/HTML5.svg" alt="HTML5 Icon" title="HTML"></li>
                                     <li><img src="/assets/images/CSS3.svg" alt="CSS3 Icon" title="CSS"></li>
+                                    <li><img src="/assets/images/JavaScript.svg" alt="JavaScript Icon" title="JavaScript"></li>
+                                    <li><img src="/assets/images/PHP.svg" alt="PHP Icon" title="PHP"></li>
                                 </ul>
                                 <a class="codeLink" href="https://github.com/git-cameron/Portfolio">
                                     View Code
@@ -54,7 +56,7 @@
                         <div class="content">
                             <h3 class="cardTitle">Ray Tracing</h3>
                             <p>
-                                A Monte Carlo ray tracer for simulating lighting, shadows and reflections running on the GPU.
+                                A Monte Carlo ray tracer for simulating lighting, shadows and reflections running on the GPU with implemented BVH acceleration.
                             </p>
                             <div class="contentFooter">
                                 <ul class="tags">

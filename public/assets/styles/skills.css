@@ -48,7 +48,7 @@
     display: grid;
     font-size: 1.2em;
     gap: 1em;
-    grid-template-columns: 6em 1fr 7em;
+    grid-template-columns: 7em 1fr 7em;
     padding: 0.5em;
     transition: box-shadow 0.2s ease, transform 0.2s ease;
 }
@@ -71,6 +71,11 @@
 
 .skill img:hover {
     filter: brightness(0.8) grayscale(30%);
+}
+
+.skill p {
+    overflow-wrap: break-word;
+    word-break: break-word;
 }
 
 .barOuter, .barInner {

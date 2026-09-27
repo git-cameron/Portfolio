@@ -50,9 +50,9 @@
                         <p>HTML</p>
                     </div>
                     <div class="barOuter">
-                        <div class="barInner beginner"></div>
+                        <div class="barInner intermediate"></div>
                     </div>
-                    <p class="experience">Beginner</p>
+                    <p class="experience">Intermediate</p>
                 </li>
 
                 <li>
@@ -68,8 +68,41 @@
 
                 <li>
                     <div class="skill">
+                        <img src="/assets/images/JavaScript.svg" alt="JavaScript Icon" title="JavaScript">
+                        <p>JavaScript</p>
+                    </div>
+                    <div class="barOuter">
+                        <div class="barInner beginner"></div>
+                    </div>
+                    <p class="experience">Beginner</p>
+                </li>
+
+                <li>
+                    <div class="skill">
+                        <img src="/assets/images/PHP.svg" alt="PHP Icon" title="PHP">
+                        <p>PHP</p>
+                    </div>
+                    <div class="barOuter">
+                        <div class="barInner beginner"></div>
+                    </div>
+                    <p class="experience">Beginner</p>
+                </li>
+
+                <li>
+                    <div class="skill">
                         <img src="/assets/images/Python.svg" alt="Python Icon" title="Python">
                         <p>Python</p>
+                    </div>
+                    <div class="barOuter">
+                        <div class="barInner intermediate"></div>
+                    </div>
+                    <p class="experience">Intermediate</p>
+                </li>
+
+                <li>
+                    <div class="skill">
+                        <img src="/assets/images/MySQL.svg" alt="MySQL Icon" title="MySQL">
+                        <p>SQL</p>
                     </div>
                     <div class="barOuter">
                         <div class="barInner beginner"></div>
@@ -140,6 +173,17 @@
                         <div class="barInner intermediate"></div>
                     </div>
                     <p class="experience">Intermediate</p>
+                </li>
+
+                <li>
+                    <div class="skill">
+                        <img src="/assets/images/Linux.svg" alt="Linux Icon" title="Linux">
+                        <p>Linux</p>
+                    </div>
+                    <div class="barOuter">
+                        <div class="barInner beginner"></div>
+                    </div>
+                    <p class="experience">Beginner</p>
                 </li>
 
                 <li>

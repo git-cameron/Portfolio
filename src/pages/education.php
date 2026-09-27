@@ -35,10 +35,10 @@
                 </li>
 
                 <li class="event">
-                    <p class="date">2025-Present</p>
+                    <p class="date">2025-2026</p>
                     <div class="marker"></div>
                     <div class="card">
-                        <h3 class="cardTitle">University</h3>
+                        <h3 class="cardTitle">University Year 1</h3>
                         <p>
                             BSc Computer Science with Industrial Experience at <a href="https://www.qmul.ac.uk/">Queen Mary University of London</a>.
                         </p>
@@ -57,6 +57,25 @@
                             <li>Fundamentals of Web Technology</li>
                             <li>Information System Analysis</li>
                             <li>Automata and Formal Languages</li>
+                        </ul>
+                    </div>
+                </li>
+
+                <li class="event">
+                    <p class="date">2026-Present</p>
+                    <div class="marker"></div>
+                    <div class="card">
+                        <h3 class="cardTitle">University Year 2</h3>
+                        <p>
+                            BSc Computer Science with Industrial Experience at <a href="https://www.qmul.ac.uk/">Queen Mary University of London</a>.
+                        </p>
+
+                        <h4>Semester 3</h4>
+                        <ul>
+                            <li>Algorithms and Data Structures</li>
+                            <li>Database Systems</li>
+                            <li>Probability and Matrices</li>
+                            <li>Software Engineering</li>
                         </ul>
                     </div>
                 </li>

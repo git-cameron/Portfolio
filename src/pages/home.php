@@ -65,15 +65,6 @@
                         </p>
                     </article>
                 </li>
-                
-                <li>
-                    <article class="card jump">
-                        <h3 class="cardTitle"><a href="/blog">Blog</a></h3>
-                        <p>
-                            A collection of my thoughts on Computer Science, technology, and my experience as an undergraduate student.
-                        </p>
-                    </article>
-                </li>
             </ul>
 
         </section>
